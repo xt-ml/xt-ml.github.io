@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://xt-ml.github.io/</loc>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/shadow-claw-screenshot-1024x768.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-daw-1920x993.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-draw-1920x961.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-light-meter-1071x768.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-template-1024x768.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-agent-cli-weather-1024x768.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_block-garden-knowledge-hub-1024x768.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_pwgen-knowledge-hub-1024x768.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/shadow-claw-single-file/</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/llms.txt</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/AGENTS.md</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/docs/README.md</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/docs/shadow-claw.md</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/docs/workbenches.md</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/docs/templates-and-hubs.md</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/docs/discovery-and-protocols.md</loc>
+  </url>
+</urlset>

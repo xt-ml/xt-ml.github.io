@@ -1,0 +1,33 @@
+# xt-ml Organization Documentation
+
+> Architectural guides, project summaries, and protocol discovery indices for the **xt-ml** ecosystem.
+
+## Guides
+
+| Guide                                                              | Scope                                                                                                                                                                                                                                     |
+| :----------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [ShadowClaw Deep Dive](shadow-claw.md)                             | Dual-runtime engine, WebVM (Unkernel/v86) + floating `@xterm/xterm` + rootless X11, Shared `AudioHost`, A2UI v1.0, providers & Shared Model Cache, 50+ tools, MCP/WebMCP, Monaco File Viewer, `/lib/` ESM exports, and DSD SSR            |
+| [Creative & Hardware Workbenches](workbenches.md)                  | **ShadowClaw DAW** (50 `scdaw_*` tools, SoundFont 2, Web MIDI, spectral/WSOLA DSP), **ShadowClaw Draw** (Vector/Bitmap/Animation, 36 `scdraw_*` tools), and **TinyDuino LightMeter** (Web Bluetooth/BGAPI, Wokwi, 13 `tinyduino_*` tools) |
+| [Distributions, Templates & Knowledge Hubs](templates-and-hubs.md) | **ShadowClaw Single File**, **ShadowClaw Template**, **ShadowClaw Agent CLI Weather**, **Block Garden Knowledge Hub**, and **pwgen Knowledge Hub**                                                                                        |
+| [Discovery & Protocols](discovery-and-protocols.md)                | Master directory of `llms.txt`, `AGENTS.md`, RFC v0.2.0 `agent-skills`, SEP-2127 MCP, A2A, A2UI, and WebMCP endpoints                                                                                                                     |
+
+## Root Portal Files
+
+- [Portal Homepage](https://xt-ml.github.io/) ([`index.html`](../index.html))
+- [Organization README](../README.md)
+- [LLM Context Index (`llms.txt`)](../llms.txt)
+- [Agent Conventions (`AGENTS.md`)](../AGENTS.md)
+
+## Ecosystem Matrix
+
+| Project                          | Live Site                                                                                               | `llms.txt`                                                                 | `AGENTS.md`                                                                             | Source Repository                                                                               |
+| :------------------------------- | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
+| **ShadowClaw** _(Main Project)_  | [xt-ml.github.io/shadow-claw](https://xt-ml.github.io/shadow-claw/)                                     | [llms.txt](https://xt-ml.github.io/shadow-claw/llms.txt)                   | [AGENTS.md](https://xt-ml.github.io/shadow-claw/AGENTS.md)                              | [`xt-ml/shadow-claw`](https://github.com/xt-ml/shadow-claw)                                     |
+| **ShadowClaw Single File**       | [xt-ml.github.io/shadow-claw-single-file](https://xt-ml.github.io/shadow-claw-single-file/)             | —                                                                          | —                                                                                       | [`xt-ml/shadow-claw-single-file`](https://github.com/xt-ml/shadow-claw-single-file)             |
+| **ShadowClaw DAW**               | [xt-ml.github.io/shadow-claw-daw](https://xt-ml.github.io/shadow-claw-daw/)                             | [llms.txt](https://xt-ml.github.io/shadow-claw-daw/llms.txt)               | [AGENTS.md](https://xt-ml.github.io/shadow-claw-daw/AGENTS.md)                          | [`xt-ml/shadow-claw-daw`](https://github.com/xt-ml/shadow-claw-daw)                             |
+| **ShadowClaw Draw**              | [xt-ml.github.io/shadow-claw-draw](https://xt-ml.github.io/shadow-claw-draw/)                           | [llms.txt](https://xt-ml.github.io/shadow-claw-draw/llms.txt)              | [AGENTS.md](https://xt-ml.github.io/shadow-claw-draw/AGENTS.md)                         | [`xt-ml/shadow-claw-draw`](https://github.com/xt-ml/shadow-claw-draw)                           |
+| **TinyDuino LightMeter**         | [xt-ml.github.io/shadow-claw-light-meter](https://xt-ml.github.io/shadow-claw-light-meter/)             | [llms.txt](https://xt-ml.github.io/shadow-claw-light-meter/llms.txt)       | [AGENTS.md](https://xt-ml.github.io/shadow-claw-light-meter/AGENTS.md)                  | [`xt-ml/shadow-claw-light-meter`](https://github.com/xt-ml/shadow-claw-light-meter)             |
+| **ShadowClaw Template**          | [xt-ml.github.io/shadow-claw-template](https://xt-ml.github.io/shadow-claw-template/)                   | [llms.txt](https://xt-ml.github.io/shadow-claw-template/llms.txt)          | [AGENTS.md](https://xt-ml.github.io/shadow-claw-template/AGENTS.md)                     | [`xt-ml/shadow-claw-template`](https://github.com/xt-ml/shadow-claw-template)                   |
+| **ShadowClaw Agent CLI Weather** | [xt-ml.github.io/shadow-claw-agent-cli-weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/) | —                                                                          | [AGENTS.md](https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/AGENTS.md) | [`xt-ml/shadow-claw-agent-cli-weather`](https://github.com/xt-ml/shadow-claw-agent-cli-weather) |
+| **Block Garden Knowledge Hub**   | [kherrick.github.io/block-garden-knowledge-hub](https://kherrick.github.io/block-garden-knowledge-hub/) | [llms.txt](https://kherrick.github.io/block-garden-knowledge-hub/llms.txt) | [AGENTS.md](https://kherrick.github.io/block-garden-knowledge-hub/AGENTS.md)            | [`kherrick/block-garden-knowledge-hub`](https://github.com/kherrick/block-garden-knowledge-hub) |
+| **pwgen Knowledge Hub**          | [kherrick.github.io/pwgen-knowledge-hub](https://kherrick.github.io/pwgen-knowledge-hub/)               | [llms.txt](https://kherrick.github.io/pwgen-knowledge-hub/llms.txt)        | [AGENTS.md](https://kherrick.github.io/pwgen-knowledge-hub/AGENTS.md)                   | [`kherrick/pwgen-knowledge-hub`](https://github.com/kherrick/pwgen-knowledge-hub)               |

@@ -1,0 +1,79 @@
+# [xt-ml.github.io](https://xt-ml.github.io/)
+
+> The central hub, documentation portal, and static deployment index for the **xt-ml** organization—anchored by **ShadowClaw**, a multi-runtime AI assistant spanning browser PWA, Electron desktop, headless Node.js CLI, and an Express control plane, alongside creative/hardware workbenches, starter templates, headless pipelines, and interactive knowledge hubs.
+
+## Organization Docs
+
+- [README.md](https://xt-ml.github.io/README.md): Organization project directory, ShadowClaw highlights, and quick-start commands
+- [AGENTS.md](https://xt-ml.github.io/AGENTS.md): Repository layout, cross-file sync contract, HTML/accessibility guardrails, and upstream references
+- [docs/README.md](https://xt-ml.github.io/docs/README.md): Organization documentation index and ecosystem matrix
+- [docs/shadow-claw.md](https://xt-ml.github.io/docs/shadow-claw.md): ShadowClaw deep dive (dual-runtime architecture, WebVM/X11, Shared AudioHost, A2UI v1.0, providers, MCP/WebMCP, Monaco, DSD SSR)
+- [docs/workbenches.md](https://xt-ml.github.io/docs/workbenches.md): Creative & hardware workbenches (ShadowClaw DAW, ShadowClaw Draw, TinyDuino LightMeter)
+- [docs/templates-and-hubs.md](https://xt-ml.github.io/docs/templates-and-hubs.md): Distributions, starter templates, headless pipelines, and Knowledge Hubs
+- [docs/discovery-and-protocols.md](https://xt-ml.github.io/docs/discovery-and-protocols.md): Master directory of `llms.txt`, `AGENTS.md`, RFC v0.2.0 `agent-skills`, MCP, and A2UI/WebMCP endpoints
+
+## Flagship Project: ShadowClaw
+
+- [ShadowClaw Live App](https://xt-ml.github.io/shadow-claw/): Reference Browser PWA deployment
+- [ShadowClaw llms.txt](https://xt-ml.github.io/shadow-claw/llms.txt): Authoritative LLM context for ShadowClaw
+- [ShadowClaw README](https://xt-ml.github.io/shadow-claw/README.md): Quick start, capabilities, architecture diagram, and tool tables
+- [ShadowClaw AGENTS.md](https://xt-ml.github.io/shadow-claw/AGENTS.md): Architectural guardrails and conventions for AI agents
+- [ShadowClaw Docs Index](https://xt-ml.github.io/shadow-claw/docs/README.md): Full index of architecture, subsystem, guide, and ADR docs
+- [System Overview](https://xt-ml.github.io/shadow-claw/docs/architecture/overview.md) · [WebVM & X11](https://xt-ml.github.io/shadow-claw/docs/subsystems/vm.md) · [A2UI v1.0](https://xt-ml.github.io/shadow-claw/docs/subsystems/a2ui.md) · [Local Models & Shared Cache](https://xt-ml.github.io/shadow-claw/docs/subsystems/local-models.md) · [Monaco Editor](https://xt-ml.github.io/shadow-claw/docs/subsystems/monaco-editor.md)
+- [WebMCP](https://xt-ml.github.io/shadow-claw/docs/subsystems/webmcp.md) · [Stateless MCP Server](https://xt-ml.github.io/shadow-claw/docs/subsystems/mcp-server.md) · [Control Plane](https://xt-ml.github.io/shadow-claw/docs/subsystems/control-plane.md) · [CLI & Static Publishing](https://xt-ml.github.io/shadow-claw/docs/subsystems/cli.md) · [Agent Skills](https://xt-ml.github.io/shadow-claw/docs/subsystems/skills.md)
+
+Zero-install CLI entry points:
+
+- `npx shadow-claw dev --open` — Launch interactive frontend client with live reload
+- `npx shadow-claw agent run "prompt"` — Run headless Node.js CLI agent (`node:sqlite`, host shell, `-f` attachments, `--a2ui tty`)
+- `npx shadow-claw a2ui render surface.jsonl` — Render declarative A2UI v1.0 surfaces in the terminal
+- `npx shadow-claw skills add <owner/repo>` — Install Open Agent Skills from `skills.sh` / GitHub
+- `npx shadow-claw agent import <source>` — Import RFC v0.2.0 remote skills, tools, and companion scripts
+- `npx shadow-claw server` / `npx shadow-claw mcp` — Start Express Control Plane (`POST /mcp`) or STDIO MCP bridge
+- `npx shadow-claw build --prod` / `--single-file` / `npx shadow-claw icons` — Compile static sites, single-file HTML bundles, and icons
+
+Use cases & live demos:
+
+- Browser-inside-a-browser & mobile X11 Linux (Unkernel Alpine WebVM + Chromium/ShadowClaw inside Firefox, `xeyes` in mobile iPad Safari): [YouTube Demo](https://www.youtube.com/watch?v=hZX_M7Sge_I)
+- Multi-instance P2P agent swarms & scheduled cron loops (WebRTC DataChannels, `spawn_subagent`, Peer Rooms): [YouTube Demo](https://www.youtube.com/watch?v=h1les1A3gcg)
+- Unified smart home & local-network IoT command centers (dual Matter & Belkin WeMo Streamable HTTP MCP servers, debounced sliders, A2UI switchboards, `BroadcastChannel` sync, local HTTPS)
+- Static personal blogs, portfolios & Knowledge Hubs (DSD SSR, RSS/Atom/RDF feeds with route allow/deny lists, SEO/OG tags, optional hidden-sidebar reader mode)
+- Local-first offline browser/CLI agents & Unix pipelines (`Qwen3-0.6B-ONNX`, `gemma-4-E2B-it-ONNX`, Shared Model Cache): [YouTube Demo](https://www.youtube.com/watch?v=zVxPGHipdvU)
+- Agent-driven Web Audio/MIDI/Graphics/BLE workbenches (`ShadowClaw DAW`, `ShadowClaw Draw`, `TinyDuino LightMeter`)
+- Cross-platform generative UI (A2UI v1.0 for Web Components & CLI TTY) & Stateless MCP live browser tab relaying
+- Portable single-file HTML workspaces (`shadow-claw build --single-file`) & `#file=`/`?file=` URL-shared apps
+
+## Child Project llms.txt & Portals
+
+- [ShadowClaw](https://xt-ml.github.io/shadow-claw/llms.txt): Live at `https://xt-ml.github.io/shadow-claw/` · Repo `https://github.com/xt-ml/shadow-claw`
+- [ShadowClaw Single File](https://xt-ml.github.io/shadow-claw-single-file/): Standalone single-file HTML distribution · [README](https://xt-ml.github.io/shadow-claw-single-file/README.md) · Repo `https://github.com/xt-ml/shadow-claw-single-file`
+- [ShadowClaw DAW](https://xt-ml.github.io/shadow-claw-daw/llms.txt): In-browser DAW (15 `<shadow-claw-daw-*>` components, 50 `scdaw_*` tools, SoundFont 2, Web MIDI, spectral/WSOLA DSP, shared `AudioHost`) · Live at `https://xt-ml.github.io/shadow-claw-daw/` · Repo `https://github.com/xt-ml/shadow-claw-daw`
+- [ShadowClaw Draw](https://xt-ml.github.io/shadow-claw-draw/llms.txt): Vector/Bitmap/Animation suite (15 `shadow-claw-draw-*` components, 36 `scdraw_*` tools, Inkscape/GIMP/GIFWorks codecs) · Live at `https://xt-ml.github.io/shadow-claw-draw/` · Repo `https://github.com/xt-ml/shadow-claw-draw`
+- [TinyDuino LightMeter](https://xt-ml.github.io/shadow-claw-light-meter/llms.txt): Hardware light meter workbench (Web Bluetooth / BGAPI, Wokwi C-chip sim, 13 `tinyduino_*` tools, 6 skills) · Live at `https://xt-ml.github.io/shadow-claw-light-meter/` · Repo `https://github.com/xt-ml/shadow-claw-light-meter`
+- [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/llms.txt): Content-only static site & skills starter template · Live at `https://xt-ml.github.io/shadow-claw-template/` · Repo `https://github.com/xt-ml/shadow-claw-template`
+- [ShadowClaw Agent CLI Weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/): Headless Open-Meteo forecasting & `gemma-4-E2B-it-ONNX` GitHub Actions pipeline · [README](https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/README.md) · Repo `https://github.com/xt-ml/shadow-claw-agent-cli-weather`
+- [Block Garden Knowledge Hub](https://kherrick.github.io/block-garden-knowledge-hub/llms.txt): 3D voxel sandbox & farming engine docs (8 skills/tools, PDF world-save postcards) · Live at `https://kherrick.github.io/block-garden-knowledge-hub/` · Repo `https://github.com/kherrick/block-garden-knowledge-hub`
+- [pwgen Knowledge Hub](https://kherrick.github.io/pwgen-knowledge-hub/llms.txt): Emscripten WebAssembly `pwgen` & `<x-pwgen>` docs (3 tools/slash commands) · Live at `https://kherrick.github.io/pwgen-knowledge-hub/` · Repo `https://github.com/kherrick/pwgen-knowledge-hub`
+
+## Agent Skills & MCP Discovery Endpoints
+
+- [ShadowClaw MCP Server Card (SEP-2127)](https://xt-ml.github.io/shadow-claw/.well-known/mcp.json)
+- [ShadowClaw AI Catalog (SEP-2127)](https://xt-ml.github.io/shadow-claw/.well-known/ai-catalog.json)
+- [ShadowClaw MCP Servers Manifest](https://xt-ml.github.io/shadow-claw/.well-known/mcp/servers.json)
+- [ShadowClaw OAuth Protected Resource Metadata (RFC 9728)](https://xt-ml.github.io/shadow-claw/.well-known/oauth-protected-resource)
+- [ShadowClaw Agent Skills (RFC v0.2.0)](https://xt-ml.github.io/shadow-claw/.well-known/agent-skills/index.json)
+- [ShadowClaw Single File Agent Skills](https://xt-ml.github.io/shadow-claw-single-file/.well-known/agent-skills/index.json)
+- [ShadowClaw DAW Agent Skills](https://xt-ml.github.io/shadow-claw-daw/.well-known/agent-skills/index.json)
+- [ShadowClaw Draw Agent Skills](https://xt-ml.github.io/shadow-claw-draw/.well-known/agent-skills/index.json)
+- [TinyDuino LightMeter Agent Skills](https://xt-ml.github.io/shadow-claw-light-meter/.well-known/agent-skills/index.json)
+- [ShadowClaw Template Agent Skills](https://xt-ml.github.io/shadow-claw-template/.well-known/agent-skills/index.json)
+- [ShadowClaw Agent CLI Weather Agent Skills](https://xt-ml.github.io/shadow-claw-agent-cli-weather/.well-known/agent-skills/index.json)
+- [Block Garden Knowledge Hub Agent Skills](https://kherrick.github.io/block-garden-knowledge-hub/.well-known/agent-skills/index.json)
+- [pwgen Knowledge Hub Agent Skills](https://kherrick.github.io/pwgen-knowledge-hub/.well-known/agent-skills/index.json)
+
+## Optional
+
+- [xt-ml GitHub Organization](https://github.com/xt-ml)
+- [sitemap.xml](https://xt-ml.github.io/sitemap.xml)
+- [sitemap-portal.xml](https://xt-ml.github.io/sitemap-portal.xml)
+- [robots.txt](https://xt-ml.github.io/robots.txt)

@@ -11,7 +11,247 @@
       name="description"
       content="Projects, documentation, and static deployments from the xt-ml organization."
     />
+    <link rel="canonical" href="https://xt-ml.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="xt-ml.github.io" />
+    <meta
+      property="og:title"
+      content="xt-ml.github.io — ShadowClaw &amp; xt-ml Projects"
+    />
+    <meta
+      property="og:description"
+      content="Projects, documentation, creative/hardware workbenches, and static deployments from the xt-ml organization, anchored by ShadowClaw."
+    />
+    <meta property="og:url" content="https://xt-ml.github.io/" />
+    <meta
+      property="og:image"
+      content="https://xt-ml.github.io/shadow-claw/assets/screenshots/shadow-claw-screenshot-1024x768.png"
+    />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="768" />
+    <meta
+      property="og:image:alt"
+      content="ShadowClaw interactive AI assistant interface"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="xt-ml.github.io — ShadowClaw &amp; xt-ml Projects"
+    />
+    <meta
+      name="twitter:description"
+      content="Projects, documentation, creative/hardware workbenches, and static deployments from the xt-ml organization, anchored by ShadowClaw."
+    />
+    <meta
+      name="twitter:image"
+      content="https://xt-ml.github.io/shadow-claw/assets/screenshots/shadow-claw-screenshot-1024x768.png"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://xt-ml.github.io/#organization",
+            "name": "xt-ml",
+            "url": "https://xt-ml.github.io/",
+            "sameAs": ["https://github.com/xt-ml"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://xt-ml.github.io/#website",
+            "name": "xt-ml.github.io",
+            "url": "https://xt-ml.github.io/",
+            "publisher": { "@id": "https://xt-ml.github.io/#organization" }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://xt-ml.github.io/#webpage",
+            "url": "https://xt-ml.github.io/",
+            "name": "xt-ml.github.io — Published Projects & Documentation",
+            "isPartOf": { "@id": "https://xt-ml.github.io/#website" },
+            "about": { "@id": "https://xt-ml.github.io/#organization" },
+            "mainEntity": { "@id": "https://xt-ml.github.io/#projects" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://xt-ml.github.io/#projects",
+            "name": "Published xt-ml Projects & Sites",
+            "numberOfItems": 9,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "ShadowClaw",
+                  "description": "Multi-runtime AI assistant uniting a Browser PWA & Electron desktop client, headless Node.js CLI agent, Express Control Plane, Unkernel/v86 WebVM with floating @xterm/xterm and rootless X11 GUI forwarding, A2UI v1.0 surfaces, Shared AudioHost, Shared Model Cache, Monaco File Viewer, WebMCP, and Stateless MCP server.",
+                  "url": "https://xt-ml.github.io/shadow-claw/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web, Linux, macOS, Windows",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/shadow-claw-screenshot-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "ShadowClaw Single File",
+                  "description": "Zero-install, zero-build standalone single-file HTML distribution of ShadowClaw powered by CDN modular ESM Import Maps, Tier 1 markdown page seeding, OPFS, just-bash, WebMCP, and in-browser or cloud AI.",
+                  "url": "https://xt-ml.github.io/shadow-claw-single-file/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-single-file",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "ShadowClaw DAW",
+                  "description": "Zero-runtime-dependency in-browser Digital Audio Workstation workbench with 15 <shadow-claw-daw-*> Web Components, 50 scdaw_* WebMCP tools, SoundFont 2 synthesis, Web MIDI, FFT/STFT spectral & WSOLA DSP, shared AudioHost routing, and WAV/DAWproject/SMF exports.",
+                  "url": "https://xt-ml.github.io/shadow-claw-daw/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-daw",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-daw-1920x993.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "ShadowClaw Draw",
+                  "description": "Three-studio Vector (SVG), Bitmap (Canvas 2D), and Animation graphical suite featuring 15 shadow-claw-draw-* Web Components, 36 scdraw_* WebMCP tools, Inkscape Bezier morphing, GIMP CIE L*a*b* GIF optimization, APNG/Animated SVG codecs, and GIFWorks capture/trim.",
+                  "url": "https://xt-ml.github.io/shadow-claw-draw/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-draw",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-draw-1920x961.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "TinyDuino LightMeter",
+                  "description": "Hardware light meter sensory workbench for TinyDuino (ASM2001) + Bluegiga BLE112 (ASD2112) + KY-018 photoresistor with Web Bluetooth GATT telemetry, Wokwi C-chip simulation, 13 tinyduino_* WebMCP tools, and 6 autonomous skills.",
+                  "url": "https://xt-ml.github.io/shadow-claw-light-meter/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-light-meter",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-light-meter-1071x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "ShadowClaw Template",
+                  "description": "Content-only starter repository for static websites, knowledge hubs, and declarative agent skills/tools built with ShadowClaw and deployed via GitHub Actions.",
+                  "url": "https://xt-ml.github.io/shadow-claw-template/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-template",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web, Linux, macOS, Windows",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-template-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "ShadowClaw Agent CLI Weather",
+                  "description": "Model-agnostic headless weather station, 1-16 day forecasting engine, and outdoor operational advisor powered by shadow-claw agent, Open-Meteo APIs, and Unix pipelines.",
+                  "url": "https://xt-ml.github.io/shadow-claw-agent-cli-weather/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-agent-cli-weather",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Linux, macOS, Windows",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-agent-cli-weather-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Block Garden Knowledge Hub",
+                  "description": "Interactive documentation portal and technical reference for Block Garden, a 3D voxel sandbox exploration, procedural Simplex-noise world generation, and farming engine with 8 bundled agent skills/tools.",
+                  "url": "https://kherrick.github.io/block-garden-knowledge-hub/",
+                  "codeRepository": "https://github.com/kherrick/block-garden-knowledge-hub",
+                  "applicationCategory": "GameApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_block-garden-knowledge-hub-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "pwgen Knowledge Hub",
+                  "description": "Interactive documentation platform and demonstration engine for Theodore Ts'o's classic Unix pwgen password generator compiled to WebAssembly via Emscripten, featuring <x-pwgen> custom elements and 3 declarative agent tools.",
+                  "url": "https://kherrick.github.io/pwgen-knowledge-hub/",
+                  "codeRepository": "https://github.com/kherrick/pwgen-knowledge-hub",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web, Linux, macOS, Windows",
+                  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+                  "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_pwgen-knowledge-hub-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <meta name="theme-color" content="#0969da" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM Context"
+    />
     <link
       rel="icon"
       type="image/x-icon"
@@ -472,6 +712,78 @@
       .project-card__subpages-list li a {
         font-weight: 500;
         color: var(--md-sys-color-primary);
+      }
+
+      /* Featured Project Accent & Capability Grid */
+      .project-card--featured {
+        border-color: color-mix(
+          in srgb,
+          var(--md-sys-color-primary) 45%,
+          var(--md-sys-color-outline)
+        );
+      }
+
+      .project-card__badge {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        background-color: var(--md-sys-color-primary-container);
+        color: var(--md-sys-color-on-primary-container);
+        vertical-align: middle;
+        margin-left: 0.5rem;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 0.85rem;
+        margin-top: 1rem;
+      }
+
+      .feature-grid--two-col {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      }
+
+      .feature-item {
+        background-color: var(--md-sys-color-surface-variant);
+        border: 1px solid var(--md-sys-color-outline-variant);
+        border-radius: var(--md-sys-shape-corner-small, 8px);
+        padding: 0.85rem 1rem;
+      }
+
+      .feature-item__title {
+        margin: 0 0 0.35rem;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--md-sys-color-on-surface);
+      }
+
+      .feature-item__desc {
+        margin: 0;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        color: var(--md-sys-color-on-surface-variant);
+      }
+
+      .feature-item__links {
+        margin: 0.5rem 0 0;
+        font-size: 0.82rem;
+        font-weight: 500;
+      }
+
+      h3.section-subheading {
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin-top: 1.25rem;
+        margin-bottom: 0.5rem;
+        color: var(--md-sys-color-on-background);
+      }
+
+      pre:focus-visible {
+        outline: 2px solid var(--md-sys-color-primary);
+        outline-offset: 2px;
       }
 
       /* Code Blocks & Monospace */
@@ -956,12 +1268,13 @@
 
         <!-- ShadowClaw -->
         <article
-          class="card outlined project-card"
+          class="card outlined project-card project-card--featured"
           aria-labelledby="proj-shadow-claw"
         >
           <div class="project-card__header">
             <h4 class="project-card__title" id="proj-shadow-claw">
               <a href="https://xt-ml.github.io/shadow-claw/">ShadowClaw</a>
+              <span class="project-card__badge">Main Project</span>
             </h4>
             <div class="project-card__actions">
               <a href="https://xt-ml.github.io/shadow-claw/" class="button text"
@@ -974,17 +1287,150 @@
                 >README</a
               >
               <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/README.md"
+                class="button text"
+                >Docs</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
               <a href="https://github.com/xt-ml/shadow-claw" class="button text"
                 >GitHub Repo</a
               >
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Personal AI agent that runs natively in the terminal, on mobile,
-            desktop, and in the browser. Features real shell and filesystem
-            access, local offline models and cloud LLMs, scheduled tasks, and a
-            built-in MCP server bridge.
+            Multi-runtime AI assistant uniting an interactive frontend client
+            (Browser PWA &amp; native Electron desktop app with off-main-thread
+            Web Worker orchestration, reactive native Web Components + TC39
+            Signals, and OPFS + IndexedDB storage), a host-native headless
+            Node.js CLI agent participant (<code>shadow-claw agent</code> with
+            <code>node:sqlite</code>, <code>NodeFsDirectoryHandle</code>, and
+            native OS shell execution), and a local Express Control Plane (<code
+              >shadow-claw server</code
+            >) with SSE, WebSocket, and peer-to-peer WebRTC DataChannel bridges,
+            in-browser WebMCP (<code>document.modelContext</code>), and an
+            official Stateless MCP server (Streamable HTTP
+            <code>POST /mcp</code> &amp; STDIO <code>shadow-claw mcp</code>).
           </p>
+
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">
+              Core Capabilities &amp; Recent Highlights:
+            </h5>
+            <div class="feature-grid">
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  WebVM Alpine Linux, Floating Terminal &amp; X11 GUI
+                </h6>
+                <p class="feature-item__desc">
+                  Sandboxed <code>just-bash</code> POSIX emulator by default,
+                  plus optional WebVM Alpine Linux powered by
+                  <strong>Unkernel</strong> (default) or
+                  <strong>v86</strong> (compatibility), offline-first
+                  <code>CacheStorage</code> caching, persistent
+                  <code>kwdata</code> ext4 disk in IndexedDB, digest-tracked
+                  bidirectional 9p↔OPFS sync, a floating
+                  <code>&lt;dialog popover="manual"&gt;</code>
+                  <code>@xterm/xterm</code> terminal, rootless X11 GUI display
+                  forwarding (<code>&lt;shadow-claw-x11-window&gt;</code> +
+                  chromeless X11 popups with coordinate sync &amp; touch Pointer
+                  Events), deny-by-default outbound networking (<code
+                    >/ws/wisp</code
+                  >
+                  &amp; <code>/ws/gateway</code> bridges), and agent/WebMCP
+                  tools (<code>vm_status</code>, <code>x11_*</code>,
+                  <code>terminal_*</code>, <code>vm_preview_port</code>) backed
+                  by the bundled <code>webvm-alpine</code> skill.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  A2UI v1.0 Interactive Surfaces
+                </h6>
+                <p class="feature-item__desc">
+                  Declarative A2UI v1.0 protocol engine
+                  (<code>A2UIMessageProcessor</code>, vendored JSON Schema
+                  validation), browser Web Components (<code
+                    >&lt;shadow-claw-a2ui&gt;</code
+                  >
+                  with 18 Basic + 4 ShadowClaw extensions:
+                  <code>CodeBlock</code>, <code>FileLink</code>,
+                  <code>DataTable</code>, <code>Badge</code>), zero-dependency
+                  CLI TTY renderer (<code>shadow-claw a2ui</code>,
+                  <code>agent run --a2ui tty</code>), and multi-transport
+                  delivery across Control Plane HTTP/SSE, WebRTC, A2A HTTP, MCP
+                  (<code>org.a2ui/ui</code>), and AG-UI
+                  (<code>ACTIVITY_SNAPSHOT</code>).
+                </p>
+              </div>
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  Shared Web Audio Host &amp; VM Sound
+                </h6>
+                <p class="feature-item__desc">
+                  Shared <code>AudioHost</code> with named buses
+                  (<code>system</code>, <code>vm</code>, <code>daw</code>),
+                  lifecycle signals, PCM streaming, terminal sound controls,
+                  notification audio routing, and Unkernel / v86 SB16 &amp; PC
+                  speaker worker bridges—reusable across workbench apps like
+                  ShadowClaw DAW.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  In-Browser, Local &amp; Cloud Inference + Shared Model Cache
+                </h6>
+                <p class="feature-item__desc">
+                  Private in-browser inference by default via Transformers.js
+                  (<code>onnx-community/Qwen3-0.6B-ONNX</code>, WebGPU with
+                  automatic CPU/WASM fallback), Chrome Prompt API
+                  (<code>window.LanguageModel</code>) + polyfills, LiteRT-LM
+                  WebGPU, local Ollama/Llamafile/Agentfile
+                  (<code>LocalBinaryDriver</code>), cloud providers (OpenRouter,
+                  Anthropic, OpenAI, Google Gemini, AWS Bedrock, Vertex AI), and
+                  opt-in Shared Model Cache (<code>CacheStorage</code>
+                  zero-redownload migration, HTTP mirror
+                  <code>/model-cache/hf/*</code>,
+                  <code>shadow-claw agent model migrate</code>).
+                </p>
+              </div>
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  50+ Agent Tools, WebMCP &amp; Open Agent Skills
+                </h6>
+                <p class="feature-item__desc">
+                  Built-in tools across Files, Shell, WebVM/X11, Built-in AI,
+                  Git, Web, Compute, Subagents/Peers, Tasks, Email, Peer Rooms,
+                  Remote MCP, and A2UI; Chrome 160+ WebMCP
+                  <code>Tool</code> interface +
+                  <code>@w3c/webmcp-polyfill</code>; Open Agent Skills (<code
+                    >npx shadow-claw skills</code
+                  >
+                  / <code>skills.sh</code> / <code>skills-lock.json</code>) and
+                  RFC v0.2.0 remote importer (<code>agent import</code>,
+                  <code>skills:index</code>).
+                </p>
+              </div>
+              <div class="feature-item">
+                <h6 class="feature-item__title">
+                  Lazy-Loaded Monaco Editor, Modular ESM &amp; DSD SSR
+                </h6>
+                <p class="feature-item__desc">
+                  Opt-in lazily loaded Monaco code editor in the File Viewer
+                  (JSON, CSS, HTML, SVG/XML, Markdown, Mermaid, Trusted Types,
+                  mobile-first), modular <code>/lib/</code> ESM package exports
+                  (<code>.</code>, <code>./components</code>,
+                  <code>./signals</code>, <code>./utils</code>) with local
+                  <code>&lt;script type="importmap"&gt;</code> injection
+                  (including iframe <code>srcdoc</code>), shared
+                  <code>#file=</code>/<code>?file=</code> URL loading,
+                  Declarative Shadow DOM SSR (CLS &lt; 0.02), RSS/Atom/RDF
+                  feeds, Brotli/Gzip pre-compression, and automated template
+                  icon synthesis (<code>shadow-claw icons</code>).
+                </p>
+              </div>
+            </div>
+          </div>
 
           <div class="project-card__subpages">
             <h5 class="project-card__subpages-heading">
@@ -1074,10 +1520,17 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Zero-install, standalone single-file distribution of ShadowClaw
-            encapsulated in a single HTML document (~64 KB). Powered by
-            CDN-delivered modular ESM, browser-native Import Maps, OPFS, and
-            in-browser local AI via WebGPU/WASM and the Prompt API.
+            Zero-install, zero-build standalone single-file HTML distribution of
+            ShadowClaw (Tier 1 / Tier 3 architecture) bundling the Declarative
+            Shadow DOM shell, inline
+            <code>&lt;script type="text/markdown"&gt;</code> pages with
+            client-side dedenting/self-healing, and CDN-backed modular ESM
+            Import Maps (<code>unpkg</code> with automatic fallbacks to
+            <code>esm.sh</code> and <code>cdn.jsdelivr.net</code>),
+            off-main-thread Web Worker, OPFS + IndexedDB,
+            <code>just-bash</code>, WebMCP, and in-browser Transformers.js
+            (WebGPU/WASM), Chrome Prompt API, or cloud LLM providers, compiled
+            with <code>npx shadow-claw build --single-file</code>.
           </p>
         </article>
       </section>
@@ -1118,16 +1571,29 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            In-browser Digital Audio Workstation (DAW) workbench and Web Audio
-            API synthesis engine powered by ShadowClaw. Features TC39-shaped
-            reactive Signals, Web Components
-            (<code>&lt;scdaw-workbench&gt;</code>,
-            <code>&lt;scdaw-transport&gt;</code>,
-            <code>&lt;scdaw-mixer&gt;</code>,
-            <code>&lt;scdaw-sequencer&gt;</code>), 15 declarative
-            <code>scdaw_*</code> WebMCP audio tools, autonomous musical agent
-            skills, Web Locks leader election, and high-speed offline WAV
-            rendering.
+            Zero-runtime-dependency in-browser Digital Audio Workstation (DAW)
+            workbench powered by ShadowClaw, built with Vanilla JS Web Audio
+            API, Web MIDI API, TC39 Signals, and strict TypeScript 7 JSDoc type
+            checking. Features 15 modular
+            <code>&lt;shadow-claw-daw-*&gt;</code> Custom Elements (including
+            <code>&lt;shadow-claw-daw-workbench&gt;</code>,
+            <code>&lt;shadow-claw-daw-timeline&gt;</code>,
+            <code>&lt;shadow-claw-daw-wave-editor&gt;</code>, and
+            <code>&lt;shadow-claw-daw-midi-keyboard&gt;</code>), 50 declarative
+            <code>scdaw_*</code> WebMCP tools, non-destructive clip editing +
+            offline <code>Float32Array</code> DSP + FFT/STFT spectral
+            restoration + WSOLA time-stretching/pitch-shifting, autonomous
+            multi-bar <code>SongSpec</code> composition, SoundFont 2 synthesis
+            (<code>A320U.sf2</code>, <code>gm-lofi.sf2</code>, 128 GM
+            instruments), Web MIDI hardware I/O (MIDI Learn, Soft Takeover,
+            <code>M-VAVE SMC-Mixer</code> preset) + on-screen/QWERTY keyboard,
+            shared ShadowClaw <code>AudioHost</code> routing (<code>daw</code>
+            output bus + optional live <code>vm</code> bus capture), 15
+            autonomous skills, 16/24/32-bit offline WAV rendering, stem ZIP
+            export, SMF MIDI (<code>.mid</code>) &amp; DAWproject v1.0
+            (<code>.dawproject</code>) interchange, and compressed
+            <code>#file=</code>/<code>?file=</code> URL sharing
+            (<code>?autoplay=true</code>).
           </p>
 
           <div class="project-card__subpages">
@@ -1137,65 +1603,78 @@
             <ul class="project-card__subpages-list">
               <li>
                 <a href="https://xt-ml.github.io/shadow-claw-daw/main/"
-                  >Interactive Workbench</a
+                  >Live Workbench</a
                 >
-                (<code>/main/</code>) — Direct-rendered pinned DAW workbench
-                (<code>scdaw.html</code>), transport controls, multi-track
-                mixer, step sequencer, and audio graph visualizers.
+                (<code>/main/</code>) — Interactive DAW workbench, transport
+                controls, multi-track arrangement timeline, mixer, piano roll,
+                drum matrix, wave editor, synth rack, and QWERTY/MIDI keyboard.
               </li>
               <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-daw/main/architecture/"
-                  >Audio Architecture</a
+                  >Architecture &amp; Engine</a
                 >
-                (<code>/main/architecture/</code>) — Subsystem architecture
-                separating pure musical logic, lookahead scheduling, Web Locks
-                leader election (<code>scdaw-engine</code>), and Web Audio API
-                lifecycle management.
+                (<code>/main/architecture/</code>) — Pure JS musical engine,
+                SoundFont 2 synthesis, FFT/STFT spectral &amp; WSOLA DSP, shared
+                <code>AudioHost</code> routing, and Web Audio lifecycle
+                management.
               </li>
               <li>
                 <a href="https://xt-ml.github.io/shadow-claw-daw/main/tools/"
-                  >Declarative WebMCP Tools</a
+                  >WebMCP Tools Reference</a
                 >
-                (<code>/main/tools/</code>) — 15 declarative
-                <code>scdaw_*</code> WebMCP tools for synthesis patching, track
-                sequencing, pattern automation, channel mixing, and master bus
-                control.
+                (<code>/main/tools/</code>) — 50 declarative
+                <code>scdaw_*</code> WebMCP tools for song composition, sound
+                design, clip/spectral/WSOLA DSP, recording, live MIDI routing,
+                automation, sends, mixing, and DAWproject/MIDI/WAV export.
               </li>
               <li>
                 <a href="https://xt-ml.github.io/shadow-claw-daw/main/skills/"
                   >Autonomous Agent Skills</a
                 >
-                (<code>/main/skills/</code>) — Declarative agent workflows
-                conforming to the Agent Skills standard: <code>/beat</code>,
-                <code>/jam</code>, <code>/mixdown</code>, <code>/bounce</code>,
-                <code>/scdaw-status</code>, and <code>/scdaw-doctor</code>.
+                (<code>/main/skills/</code>) — 15 Agent Skills workflows:
+                <code>/song</code>, <code>/beat</code>, <code>/jam</code>,
+                <code>/acid-jam</code>, <code>/trap-beat</code>,
+                <code>/lofi-session</code>, <code>/soundfont-orchestra</code>,
+                <code>/mixdown</code>, <code>/bounce</code>,
+                <code>/scdaw-status</code>, <code>/scdaw-doctor</code>,
+                <code>/scdaw-automate</code>, <code>/scdaw-audio-clip</code>,
+                <code>/audio-editing</code>, and <code>/scdaw-record</code>.
               </li>
               <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-daw/main/workbench/"
-                  >Reactive UI Components</a
+                  >Workbench, Piano Roll &amp; MIDI Keyboard</a
                 >
-                (<code>/main/workbench/</code>) — Component reference for custom
-                elements synchronized via microtask-batched Signals and Web
-                Worker IPC bridges.
+                (<code>/main/workbench/</code>) — Component reference for all 15
+                <code>&lt;shadow-claw-daw-*&gt;</code> custom elements,
+                mobile-first container queries, MIDI Learn, and signal
+                reactivity.
               </li>
               <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-daw/main/porting-and-attribution/"
-                  >Porting &amp; Attribution</a
+                  >Attribution &amp; Provenance</a
                 >
                 (<code>/main/porting-and-attribution/</code>) — Provenance,
-                sound generator architecture, and AGPLv3 licensing details.
+                SoundFont/DSP attributions, and AGPLv3 licensing details.
               </li>
               <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-daw/main/troubleshooting/"
-                  >Troubleshooting &amp; Diagnostics</a
+                  >Troubleshooting &amp; URL Sharing</a
                 >
                 (<code>/main/troubleshooting/</code>) — AudioContext user
-                gesture requirements, Web Locks leader election recovery, and
-                latency tuning.
+                gesture requirements, compressed <code>#file=</code> URL
+                sharing, Web MIDI setup, and latency tuning.
+              </li>
+              <li>
+                <a href="https://xt-ml.github.io/shadow-claw-daw/main/examples/"
+                  >Song Showcase &amp; Programmatic Examples</a
+                >
+                (<code>/main/examples/</code>) — Ready-to-play multi-track
+                compositions and programmatic <code>SongSpec</code> / WebMCP
+                arrangement examples.
               </li>
               <li>
                 <a href="https://xt-ml.github.io/shadow-claw-daw/main/memory/"
@@ -1239,14 +1718,18 @@
           </div>
           <p class="subtitle project-card__desc">
             Three-studio, mobile-first Vector (SVG), Bitmap (Canvas 2D), and
-            Animation suite featuring Inkscape-inspired Bezier pen, node
-            editing, path morphing, and trajectory tweening; GIMP-inspired
-            multi-layer blend modes, selections/clipboard, CIE L*a*b*
+            Animation suite built with Vanilla ESM JavaScript (strict TypeScript
+            7 JSDoc type checking), TC39 Signals, OPFS workspace storage, and
+            Cross-Studio Bridge (<code>globalThis.__scdraw</code>). Features
+            Inkscape-inspired Bezier pen, node editing, path morphing, and
+            trajectory tweening; GIMP-inspired multi-layer blend modes,
+            document-space offset layers, selections/clipboard, CIE L*a*b*
             quantization, Bayer/Floyd-Steinberg dithering, and delta-frame GIF
             optimization; pure-JS APNG and SMIL/CSS Animated SVG codecs;
             GIFWorks-ported screen/webcam capture, timeline trim, and Web Share
-            workflows; 10-group real-time Canvas filter pipeline; 15
-            <code>scdraw-*</code> Web Components; and 36 declarative
+            workflows; 10-group real-time Canvas filter pipeline; Full Screen
+            mode and <code>@container</code> ergonomics; 15
+            <code>shadow-claw-draw-*</code> Web Components; and 36 declarative
             <code>scdraw_*</code> WebMCP tools.
           </p>
 
@@ -1292,7 +1775,7 @@
                   >Architecture &amp; Tools</a
                 >
                 (<code>/main/architecture/</code>) — System design, 15
-                <code>scdraw-*</code> Web Components, TC39 Signals
+                <code>shadow-claw-draw-*</code> Web Components, TC39 Signals
                 <code>DrawEngine</code>, OPFS workspace storage, and 36
                 declarative <code>scdraw_*</code> WebMCP tools.
               </li>
@@ -1375,10 +1858,20 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Hardware light meter sensory workbench, Web Bluetooth GATT telemetry
-            engine, declarative WebMCP sensory tools, and autonomous agent
-            skills for TinyDuino (ASM2001) + Bluegiga BLE112 (ASD2112) + KY-018
-            photoresistor.
+            Hardware light meter sensory workbench for the 4-layer TinyDuino
+            stack (<code>ASM2001</code> ATmega328P,
+            <code>ASD2112</code> Bluegiga BLE112, <code>ASD2101</code> USB,
+            <code>ASD2009</code> Proto + KY-018 photoresistor on Pin A0).
+            Features a Web Bluetooth / BGAPI GATT telemetry engine (300ms BlueZ
+            CCCD settling delay, offline hardware simulator, and live Wokwi
+            C-chip simulation),
+            <code>&lt;shadow-claw-light-meter-control-panel&gt;</code> custom
+            element with dual SVG dials and 60-sample waveform canvas, 13
+            declarative <code>tinyduino_*</code> WebMCP sensory tools, and 6
+            autonomous agent skills (<code>/lightmeter</code>,
+            <code>/nightlight</code>, <code>/tinyduino-status</code>,
+            <code>/tinyduino-doctor</code>, <code>/daylight-harvest</code>,
+            <code>/dusk-trigger</code>).
           </p>
 
           <div class="project-card__subpages">
@@ -1387,13 +1880,20 @@
             </h5>
             <ul class="project-card__subpages-list">
               <li>
+                <a href="https://xt-ml.github.io/shadow-claw-light-meter/main/"
+                  >Portal Index</a
+                >
+                (<code>/main/</code>) — Overview, quick-start workflow, and
+                hardware documentation index.
+              </li>
+              <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-light-meter/main/tinyduino/"
                   >Interactive Workbench</a
                 >
                 (<code>/main/tinyduino/</code>) — Real-time Web Bluetooth GATT
                 telemetry workbench with dual-dial SVG gauges, scrolling
-                waveform timeline, and live hardware controls.
+                waveform timeline, packet inspector, and live hardware controls.
               </li>
               <li>
                 <a
@@ -1401,8 +1901,9 @@
                   >Hardware Architecture</a
                 >
                 (<code>/main/hardware-architecture/</code>) — 4-layer modular
-                TinyDuino stack breakdown covering ASM2001, ASD2112 BLE112,
-                ASD2101 USB, and ASD2009 Proto board.
+                TinyDuino stack breakdown covering <code>ASM2001</code>,
+                <code>ASD2112</code> BLE112, <code>ASD2101</code> USB, and
+                <code>ASD2009</code> Proto board.
               </li>
               <li>
                 <a
@@ -1420,7 +1921,7 @@
                 >
                 (<code>/main/ble112-bgapi/</code>) — Silicon Labs BGAPI protocol
                 specification, GATT handles 17/20, packet structures, and BlueZ
-                CCCD settling delay.
+                300ms CCCD settling delay.
               </li>
               <li>
                 <a
@@ -1430,6 +1931,15 @@
                 (<code>/main/ky018-calibration/</code>) — CdS photoconductivity
                 power-law formulas, empirical verification points, and
                 ADC-to-lux estimation curves.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-light-meter/main/field-diagnostics/"
+                  >Field Diagnostics</a
+                >
+                (<code>/main/field-diagnostics/</code>) — Field report covering
+                hardware verification, boot packet decoding, and serial break
+                handling.
               </li>
               <li>
                 <a
@@ -1463,18 +1973,36 @@
                   href="https://xt-ml.github.io/shadow-claw-light-meter/main/webmcp-tools/"
                   >WebMCP Sensory Tools</a
                 >
-                (<code>/main/webmcp-tools/</code>) — 13 declarative WebMCP tools
-                enabling browser AI agents to read illuminance, toggle LEDs, and
-                stream telemetry.
+                (<code>/main/webmcp-tools/</code>) — 13 declarative
+                <code>tinyduino_*</code> WebMCP tools enabling browser AI agents
+                to read illuminance, toggle LEDs, and stream telemetry.
               </li>
               <li>
                 <a
                   href="https://xt-ml.github.io/shadow-claw-light-meter/main/agent-skills/"
                   >Agent Skills</a
                 >
-                (<code>/main/agent-skills/</code>) — Autonomous agent skills
+                (<code>/main/agent-skills/</code>) — 6 autonomous agent skills
                 conforming to the open Agent Skills standard and instant slash
                 commands.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-light-meter/main/workbench-ui/"
+                  >Workbench UI</a
+                >
+                (<code>/main/workbench-ui/</code>) — Interactive
+                <code>&lt;shadow-claw-light-meter-control-panel&gt;</code>
+                architecture, real-time SVG gauge, and waveform chart.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-light-meter/main/namespace-isolation/"
+                  >Namespace Isolation</a
+                >
+                (<code>/main/namespace-isolation/</code>) — Strict namespace
+                isolation and collision prevention contract across tools,
+                events, and components.
               </li>
               <li>
                 <a
@@ -1491,8 +2019,16 @@
                   >Download Center</a
                 >
                 (<code>/main/download-center/</code>) — Direct downloads for
-                Arduino sketches, Wokwi simulation files, and JavaScript
-                modules.
+                Arduino sketches, Wokwi simulation files, BLE112 C chip, and
+                scripts.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-light-meter/main/memory/"
+                  >Agent Memory</a
+                >
+                (<code>/main/memory/</code>) — Workspace memory reference and
+                hardware sensory agent conventions.
               </li>
             </ul>
           </div>
@@ -1538,9 +2074,20 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Starter template repository for authoring and deploying static
-            websites, knowledge hubs, and custom agent skills driven by the
-            ShadowClaw engine.
+            Content-only starter repository (<code>pages/main/</code>,
+            <code>.agents/skills/</code>, <code>.agents/tools/</code>,
+            <code>.agents/scripts/</code>) for authoring and deploying static
+            websites, knowledge hubs, and custom agent skills with ShadowClaw.
+            Supports decoupled portable ESM scripts vs. presentation adapters,
+            declarative <code>shadow-claw.config.json</code> (site branding,
+            sidebar visibility, <code>enabledTools</code>, and deny-by-default
+            <code>customElements</code> allowlists &amp; domain security),
+            pretty-path routing (<code>routes.json</code>), skill/page purge
+            markers, zero-LLM <code>execution.type: "tools"</code> +
+            <code>$pipe</code> pipelines, RFC v0.2.0
+            <code>/.well-known/agent-skills/index.json</code> discovery, and
+            automated GitHub Actions deployment via
+            <code>npx shadow-claw build --prod</code>.
           </p>
 
           <div class="project-card__subpages">
@@ -1610,9 +2157,19 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Model-agnostic weather and report-generation pipeline for
-            operational forecasting, downstream markdown generation, and
-            agent-driven automation workflows.
+            Model-agnostic headless weather station, 1–16 day forecasting
+            engine, and outdoor operational advisor powered by
+            <code>shadow-claw agent</code>, Open-Meteo APIs (weather, air
+            quality, and geocoding), and Unix stream pipelines. Features
+            explicit <code>--tools</code> scoping, a 168-hour operational window
+            scanner (<code>bin/scan-window.mjs</code>), automated 6-hour GitHub
+            Actions briefings (local Transformers.js
+            <code>gemma-4-E2B-it-ONNX</code>), 4 declarative JavaScript tools
+            (<code>get_current_weather</code>,
+            <code>get_weather_forecast</code>, <code>get_air_quality</code>,
+            <code>lookup_location_coords</code>), and RFC v0.2.0
+            <code>/.well-known/agent-skills/index.json</code> discovery
+            compatible with <code>npx shadow-claw agent import</code>.
           </p>
         </article>
       </section>
@@ -1657,10 +2214,111 @@
           </div>
           <p class="subtitle project-card__desc">
             Interactive documentation portal and technical reference guide for
-            Block Garden—a 3D voxel sandbox exploration, procedural world
-            generation, and farming game engine—featuring embedded custom
-            elements, modding APIs, and in-game agent tools.
+            <strong>Block Garden</strong>—a 3D voxel sandbox exploration,
+            procedural world generation (3D Simplex noise, multi-threaded Web
+            Worker pool, volumetric BFS lighting), and farming game engine (20+
+            botanical species, depth-based ore veins)—featuring embedded
+            <code>&lt;block-garden&gt;</code> custom elements, hardened
+            opaque-origin sandboxed iframe support, privacy-first printable PDF
+            world-save postcards, a public modding API, RFC v0.2.0 discovery,
+            and 8 bundled agent skills/tools (<code>scan_for_nearby_ores</code>,
+            <code>fireworks</code>, <code>konami_code</code>,
+            <code>messaging</code>, <code>link</code>, <code>tic_tac_toe</code>,
+            <code>photo</code>, <code>video</code>).
           </p>
+
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">
+              Published Pages &amp; Chapters:
+            </h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/"
+                  >Knowledge Hub Home</a
+                >
+                (<code>/main/</code>) — Portal overview, live game launch, and
+                bundled PDF world-save postcards.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/about/"
+                  >Chapter 1: Architecture &amp; Procedural Engine</a
+                >
+                (<code>/main/about/</code>) — 3D Simplex noise, worker pool, ore
+                distribution, and volumetric BFS lighting.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/controls/"
+                  >Chapter 2: Gameplay Controls, Game Modes &amp; Save
+                  Ecosystem</a
+                >
+                (<code>/main/controls/</code>) — Desktop/mobile controls, flight
+                mode, Konami code, and save persistence.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/farming-and-botany/"
+                  >Chapter 3: Farming Mechanics &amp; Botanical Species</a
+                >
+                (<code>/main/farming-and-botany/</code>) — Soil hydration, BFS
+                light growth ticks, and 20+ plant species.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/api-examples/"
+                  >Chapter 4: Public Modding API &amp; Script Gallery</a
+                >
+                (<code>/main/api-examples/</code>) — Runtime scripting API
+                (<code>BlockGarden.mjs</code>), bookmarklets, and console mods.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/demos-and-media/"
+                  >Chapter 5: Video Demos &amp; Media Showcase</a
+                >
+                (<code>/main/demos-and-media/</code>) — Gameplay animations,
+                fireworks particle mod demos, and screenshots.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/world-saves-and-pdfs/"
+                  >Chapter 6: PDF World Saves &amp; Postcard Gallery</a
+                >
+                (<code>/main/world-saves-and-pdfs/</code>) — Gzip JSON encoded
+                into PNG <code>tEXt</code> chunks and printable PDF postcards.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/web-platform-and-performance/"
+                  >Chapter 7: Web Platform Breakdown &amp; Performance
+                  Engineering</a
+                >
+                (<code>/main/web-platform-and-performance/</code>) — Zero-VDOM
+                TC39 Signals, Shadow DOM Web Components, and sandboxed iframe
+                proxies.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/agent-skills-and-tools/"
+                  >Chapter 8: Agent Skills, Declarative Tools &amp; Slash
+                  Commands</a
+                >
+                (<code>/main/agent-skills-and-tools/</code>) — 8 declarative
+                in-world skills, decoupled presentation adapter, and RFC v0.2.0
+                discovery.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/block-garden-knowledge-hub/main/memory/"
+                  >Technical Memory &amp; Architecture Reference</a
+                >
+                (<code>/main/memory/</code>) — Workspace memory and assistant
+                reference for BlockGardener.
+              </li>
+            </ul>
+          </div>
         </article>
 
         <!-- pwgen Knowledge Hub -->
@@ -1695,34 +2353,359 @@
             </div>
           </div>
           <p class="subtitle project-card__desc">
-            Interactive documentation platform and demonstration engine for the
-            classic Unix pwgen password generator compiled to WebAssembly,
-            featuring <code>&lt;x-pwgen&gt;</code> custom elements, entropy
-            analysis, and declarative password-generation agent tools.
+            Interactive documentation platform and demonstration engine for
+            Theodore Ts'o's classic C-based Unix <code>pwgen</code> password
+            generator compiled to WebAssembly via Emscripten—spanning CLI (<code
+              >npx pwgen</code
+            >), Node.js, ESM with Base64 WASM inlining, historical
+            <code>.wbn</code>/WAPM targets, and the zero-dependency
+            <code>&lt;x-pwgen&gt;</code> Custom Element—with
+            <code>BroadcastChannel</code> WebMCP IPC, RFC v0.2.0 discovery, and
+            3 declarative agent tools/slash commands (<code>pwgen</code>,
+            <code>pwgen_help</code>, <code>pwgen_entropy</code>).
           </p>
+
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">
+              Published Pages &amp; Chapters:
+            </h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                <a href="https://kherrick.github.io/pwgen-knowledge-hub/main/"
+                  >Knowledge Hub Home</a
+                >
+                (<code>/main/</code>) — Live interactive
+                <code>&lt;x-pwgen&gt;</code> playground and overview.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/about/"
+                  >Chapter 1: Architecture, Origins &amp; WASM Evolution</a
+                >
+                (<code>/main/about/</code>) — History of Theodore Ts'o's C
+                utility and Karl Herrick's WebAssembly port.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/cli-and-flags/"
+                  >Chapter 2: CLI Usage, Options &amp; Node.js Integration</a
+                >
+                (<code>/main/cli-and-flags/</code>) — CLI flags reference
+                (<code>-s</code>, <code>-y</code>, <code>-0</code>,
+                <code>-A</code>, <code>-B</code>, <code>-v</code>,
+                <code>-r</code>, <code>-H</code>) and Node.js API.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/wasm-and-compilation/"
+                  >Chapter 3: C to WASM Compilation Pipeline</a
+                >
+                (<code>/main/wasm-and-compilation/</code>) — Dockerized
+                Emscripten (<code>emcc</code>) build scripts and single-file
+                Base64 WASM inlining.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/custom-element-and-web-integration/"
+                  >Chapter 4: Native Custom Element (&lt;x-pwgen&gt;) &amp;
+                  Frameworks</a
+                >
+                (<code>/main/custom-element-and-web-integration/</code>) —
+                Shadow DOM implementation, event handling, and framework
+                integration.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/historical-targets-wbn-wapm/"
+                  >Chapter 5: Historical Evolution: .wbn &amp; WAPM</a
+                >
+                (<code>/main/historical-targets-wbn-wapm/</code>) — Chrome Web
+                Bundles (<code>.wbn</code>) and Wasmer WAPM distribution
+                history.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/security-entropy-and-sha1/"
+                  >Chapter 6: Password Security, Phonetics &amp; SHA1 Seeding</a
+                >
+                (<code>/main/security-entropy-and-sha1/</code>) — Phonetic
+                readability vs. pure random entropy and SHA1 file hashing.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/web-platform-and-performance/"
+                  >Chapter 7: Web Platform &amp; PWA Performance</a
+                >
+                (<code>/main/web-platform-and-performance/</code>) — Workbox
+                Service Worker, sub-millisecond WASM instantiation benchmarks,
+                and PWA setup.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/agent-skills-and-tools/"
+                  >Chapter 8: Agent Skills, Tools &amp; HTTP Discovery</a
+                >
+                (<code>/main/agent-skills-and-tools/</code>) — Decoupled ESM
+                engine, slash commands (<code>/pwgen</code>,
+                <code>/pwgen-help</code>, <code>/pwgen-entropy</code>), and RFC
+                v0.2.0 discovery index.
+              </li>
+              <li>
+                <a
+                  href="https://kherrick.github.io/pwgen-knowledge-hub/main/memory/"
+                  >Main Technical Memory Reference</a
+                >
+                (<code>/main/memory/</code>) — Architecture matrix and component
+                index.
+              </li>
+            </ul>
+          </div>
         </article>
       </section>
 
-      <!-- Section: Static Publishing with ShadowClaw -->
+      <!-- Section: ShadowClaw Deep Dive & Static Publishing -->
       <section aria-labelledby="publishing-heading">
-        <h2 id="publishing-heading">Static Publishing with ShadowClaw</h2>
+        <h2 id="publishing-heading">
+          ShadowClaw Deep Dive &amp; Static Publishing
+        </h2>
 
         <p>
-          ShadowClaw combines an interactive browser or Electron client with a
-          headless Node.js agent, a local service layer, and external tool
-          connections. The same agentic core, declarative skills, and tool
-          pipelines can run across each environment.
+          ShadowClaw follows a dual-runtime agent pattern that pairs an
+          interactive browser PWA or Electron desktop client with a headless
+          Node.js CLI agent participant, a local Express Control Plane, and
+          external MCP/WebMCP/A2UI transports. The same reasoning loop,
+          declarative skills, and 50+ tools execute across both runtimes.
         </p>
 
-        <h4>Documentation</h4>
+        <h3 class="section-subheading">
+          What You Can Build: Use Cases &amp; Demos
+        </h3>
+        <div class="feature-grid feature-grid--two-col">
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Linux &amp; Desktop GUI Apps Inside Any Browser (Even on Mobile)
+            </h4>
+            <p class="feature-item__desc">
+              Boot Alpine Linux via Unkernel WebVM and forward rootless X11 apps
+              into browser windows—from running <code>xeyes</code> inside mobile
+              Safari on an iPad to launching Chromium inside Firefox and running
+              ShadowClaw inside ShadowClaw—while agents inspect and drive
+              windows via <code>x11_screenshot</code> and
+              <code>x11_interact</code>.
+            </p>
+            <p class="feature-item__links">
+              <a href="https://www.youtube.com/watch?v=hZX_M7Sge_I"
+                >YouTube Demo</a
+              >
+              ·
+              <a href="https://xt-ml.github.io/shadow-claw/docs/subsystems/vm.md"
+                >WebVM Docs</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Peer-to-Peer Multi-Agent Swarms &amp; Scheduled Loops
+            </h4>
+            <p class="feature-item__desc">
+              Coordinate multiple browser-native and headless CLI ShadowClaw
+              instances over WebRTC DataChannels in response to scheduled cron
+              tasks—each agent running its own toolset, evaluating prompts
+              independently, spawning parallel sub-agents
+              (<code>spawn_subagent</code>), replying to peers in Peer Rooms,
+              transferring files, and writing to isolated workspaces.
+            </p>
+            <p class="feature-item__links">
+              <a href="https://www.youtube.com/watch?v=h1les1A3gcg"
+                >YouTube Demo</a
+              >
+              ·
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/channels.md"
+                >Channels Docs</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Unified Smart Home &amp; Local-Network IoT Command Centers
+            </h4>
+            <p class="feature-item__desc">
+              Connect multiple local-network Streamable HTTP MCP servers (such as
+              Matter multi-color lights/plugs and Belkin WeMo UPnP switches) to
+              custom Web Component dashboards with debounced
+              brightness/RGB/color-temperature sliders, scene presets, group
+              addressing, in-chat A2UI v1.0 switchboards,
+              <code>BroadcastChannel</code> worker-to-DOM sync, and declarative
+              slash commands served over local HTTPS
+              (<code>shadow-claw serve --https</code>).
+            </p>
+            <p class="feature-item__links">
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/remote-mcp.md"
+                >Remote MCP Docs</a
+              >
+              ·
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/a2ui.md"
+                >A2UI Docs</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Static Personal Blogs, Portfolios &amp; Interactive Knowledge Hubs
+            </h4>
+            <p class="feature-item__desc">
+              Use ShadowClaw as a zero-JS-required static publishing engine for
+              multi-year personal blogs, portfolios, and documentation
+              hubs—featuring Declarative Shadow DOM SSR (CLS &lt; 0.02), RSS 2.0
+              / Atom 1.0 / RDF 1.0 syndication feeds with route allow/deny
+              lists, automatic SEO/Open Graph metadata,
+              <code>llms.txt</code> + <code>AGENTS.md</code> +
+              <code>sitemap.xml</code> generation, optional hidden-sidebar
+              reader mode (<code>sidebar.*Hidden: true</code>), and embedded
+              custom-element Knowledge Hubs (<code>Block Garden</code>,
+              <code>pwgen</code>).
+            </p>
+            <p class="feature-item__links">
+              <a href="https://xt-ml.github.io/shadow-claw-template/"
+                >Template</a
+              >
+              ·
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/pages.md"
+                >Pages Docs</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Local-First Offline AI &amp; Headless Unix Pipelines
+            </h4>
+            <p class="feature-item__desc">
+              Run private Transformers.js (<code>Qwen3-0.6B-ONNX</code>,
+              <code>gemma-4-E2B-it-ONNX</code>), Llamafile, or Ollama agents
+              offline in the browser or terminal (<code>shadow-claw agent</code>)
+              with Unix stdin/stdout piping, multimodal file attachments
+              (<code>-f</code>), Shared Model Cache, and automated GitHub
+              Actions briefings.
+            </p>
+            <p class="feature-item__links">
+              <a href="https://www.youtube.com/watch?v=zVxPGHipdvU"
+                >YouTube Demo</a
+              >
+              ·
+              <a href="https://xt-ml.github.io/shadow-claw-agent-cli-weather/"
+                >CLI Weather</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Agent-Controlled Creative Studios &amp; Physical BLE Hardware
+            </h4>
+            <p class="feature-item__desc">
+              Turn Web Audio, Web MIDI, SVG/Canvas 2D, and Web Bluetooth GATT
+              into agent-controllable workbenches via WebMCP—composing and
+              bouncing audio (<code>ShadowClaw DAW</code>, including live WebVM
+              bus capture via shared <code>AudioHost</code>), creating
+              vector/bitmap animations (<code>ShadowClaw Draw</code>), and
+              streaming telemetry from physical microcontrollers
+              (<code>TinyDuino LightMeter</code>).
+            </p>
+            <p class="feature-item__links">
+              <a href="https://xt-ml.github.io/shadow-claw-daw/">DAW</a>
+              ·
+              <a href="https://xt-ml.github.io/shadow-claw-draw/">Draw</a>
+              ·
+              <a href="https://xt-ml.github.io/shadow-claw-light-meter/"
+                >LightMeter</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Cross-Platform Generative UI (A2UI v1.0) &amp; External MCP Bridge
+            </h4>
+            <p class="feature-item__desc">
+              Author interactive agent surfaces once for both browser Web
+              Components (<code>&lt;shadow-claw-a2ui&gt;</code>) and zero-dep
+              CLI terminals (<code>shadow-claw a2ui</code>), and expose live
+              browser tabs, OPFS files, and WebMCP tools to external coding
+              agents (Claude Desktop, Cursor, Goose) over Stateless MCP
+              (Streamable HTTP &amp; STDIO).
+            </p>
+            <p class="feature-item__links">
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/a2ui.md"
+                >A2UI Docs</a
+              >
+              ·
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/mcp-server.md"
+                >MCP Server Docs</a
+              >
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <h4 class="feature-item__title">
+              Portable Single-File Workspaces &amp; URL-Shared Apps
+            </h4>
+            <p class="feature-item__desc">
+              Package an entire AI assistant, custom theme, inline Markdown
+              pages, and memory into a single standalone HTML file
+              (<code>npx shadow-claw build --single-file</code>), or share
+              complete project state directly via compressed
+              <code>#file=</code> / <code>?file=</code> URLs with zero backend
+              required.
+            </p>
+            <p class="feature-item__links">
+              <a href="https://xt-ml.github.io/shadow-claw-single-file/"
+                >ShadowClaw Single File</a
+              >
+              ·
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/cli.md"
+                >CLI Publishing Docs</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <h3 class="section-subheading">Documentation</h3>
         <p>
-          Read the
+          Browse the
+          <a href="docs/README.md">organization documentation index</a> and
+          <a href="llms.txt"><code>llms.txt</code> discovery index</a>, or read
+          ShadowClaw's
           <a href="https://xt-ml.github.io/shadow-claw/docs/README.md"
             >public documentation index</a
           >, including the
           <a
             href="https://xt-ml.github.io/shadow-claw/docs/architecture/overview.md"
             >architecture overview</a
+          >,
+          <a href="https://xt-ml.github.io/shadow-claw/docs/subsystems/vm.md"
+            >WebVM &amp; X11 guide</a
+          >,
+          <a href="https://xt-ml.github.io/shadow-claw/docs/subsystems/a2ui.md"
+            >A2UI Interactive Surfaces</a
+          >,
+          <a
+            href="https://xt-ml.github.io/shadow-claw/docs/subsystems/local-models.md"
+            >Local Models &amp; Shared Cache</a
+          >,
+          <a
+            href="https://xt-ml.github.io/shadow-claw/docs/subsystems/monaco-editor.md"
+            >Monaco Code Editor</a
           >,
           <a href="https://xt-ml.github.io/shadow-claw/docs/subsystems/cli.md"
             >CLI and static publishing guide</a
@@ -1737,91 +2720,146 @@
           >, and
           <a
             href="https://xt-ml.github.io/shadow-claw/docs/subsystems/mcp-server.md"
-            >MCP server reference</a
+            >Stateless MCP server reference</a
           >.
         </p>
 
-        <h4>Interactive Client</h4>
+        <h3 class="section-subheading">
+          Interactive Client, WebVM, X11 &amp; Shared Audio
+        </h3>
         <p>
           Run the browser-native PWA or Electron desktop app with orchestration,
           model calls, and tools isolated in a Web Worker. Client workspaces use
-          OPFS and IndexedDB, with Web Components providing the interface.
+          OPFS and IndexedDB, with native Web Components + TC39 Signals
+          providing the interface, default in-browser Transformers.js inference
+          + Shared Model Cache, sandboxed <code>just-bash</code> or optional
+          Unkernel/v86 WebVM Alpine Linux with a floating
+          <code>@xterm/xterm</code> terminal and rootless X11 GUI forwarding,
+          Shared <code>AudioHost</code> routing, and an opt-in lazy-loaded
+          Monaco File Viewer.
         </p>
-        <pre><code># Start the interactive client with live reload
+        <pre
+          role="region"
+          aria-label="Interactive client CLI command"
+          tabindex="0"
+        ><code># Start the interactive client with live reload
 npx shadow-claw dev --open</code></pre>
 
-        <h4>Headless CLI Agent</h4>
+        <h3 class="section-subheading">
+          Headless CLI Agent, Open Agent Skills &amp; A2UI
+        </h3>
         <p>
-          Run the same reasoning loop directly from a terminal or CI pipeline.
-          The CLI uses Node.js, native filesystem access, SQLite persistence,
-          host shell execution, and local or cloud model providers.
+          Run the same reasoning loop directly from a terminal or CI pipeline
+          using Node.js, native filesystem access, SQLite persistence, host
+          shell execution, and local or cloud model providers—with multi-file
+          attachments (<code>-f</code>), Hugging Face model management,
+          <code>skills.sh</code> / RFC v0.2.0 skill discovery, and zero-dep TTY
+          A2UI v1.0 surface rendering.
         </p>
-        <pre><code># Initialize a workspace and run a headless prompt
+        <pre
+          role="region"
+          aria-label="Headless CLI agent, skills, and A2UI commands"
+          tabindex="0"
+        ><code># Initialize a workspace, manage local models, and run a prompt
 npx shadow-claw agent init ./my-project
+npx shadow-claw agent model download onnx-community/gemma-4-E2B-it-ONNX
 npx shadow-claw agent --workspace ./my-project run "summarize this workspace"
 
-# Inspect available headless-safe tools and skills
-npx shadow-claw agent tools
-npx shadow-claw agent skills</code></pre>
+# Discover and install Open Agent Skills or import RFC v0.2.0 remote bundles
+npx shadow-claw skills find "react"
+npx shadow-claw skills add vercel-labs/agent-skills
+npx shadow-claw agent import https://xt-ml.github.io/shadow-claw-agent-cli-weather/
 
-        <h4>Server &amp; Control Plane</h4>
+# Validate and render A2UI v1.0 surfaces in the terminal
+npx shadow-claw a2ui validate surface.jsonl
+npx shadow-claw agent run "Build a status dashboard" --a2ui tty</code></pre>
+
+        <h3 class="section-subheading">
+          Server, Control Plane &amp; Connected Clients
+        </h3>
         <p>
           Run the backend independently of the frontend. The Express service
-          exposes the proxy, scheduler, REST control plane, and MCP endpoint so
-          static sites, browser tabs, CLI commands, and external clients can
-          share a local or remote backend.
+          exposes the proxy, scheduler, REST control plane, WebVM network
+          bridges, and MCP endpoint so static sites, browser tabs, CLI commands,
+          and external clients can share a local or remote backend across four
+          messaging channels (<code>br:</code>, <code>im:</code>,
+          <code>peer:</code>, <code>tg:</code>).
         </p>
-        <pre><code># Start services without building or serving a frontend
-npx shadow-claw server</code></pre>
+        <pre
+          role="region"
+          aria-label="Server and control plane CLI commands"
+          tabindex="0"
+        ><code># Start services without building or serving a frontend
+npx shadow-claw server
 
-        <h4>Drive Connected Clients</h4>
-        <p>
-          The control plane turns connected browser and Electron clients into
-          remotely addressable execution surfaces. From the CLI, you can list
-          clients, send prompts, inspect scheduled tasks, read client state, and
-          create or manage OPFS workspace backups.
-        </p>
-        <pre><code># Discover and operate connected clients
+# Discover and drive connected browser/Electron clients
 npx shadow-claw clients
 npx shadow-claw send "summarize the active workspace" --client &lt;id&gt;
+npx shadow-claw send-file report.md --client &lt;peerId&gt;
 npx shadow-claw tasks --client &lt;id&gt;
-npx shadow-claw backup
-npx shadow-claw backup list</code></pre>
+npx shadow-claw backup &amp;&amp; npx shadow-claw backup list</code></pre>
 
-        <h4>WebMCP &amp; External Agents</h4>
+        <h3 class="section-subheading">
+          WebMCP, Stateless MCP Server &amp; External Agents
+        </h3>
         <p>
           In supported browsers, ShadowClaw registers its tool catalog on
-          <code>document.modelContext</code> through WebMCP and routes execution
-          through the Web Worker. External AI clients can use the official MCP
-          server over Streamable HTTP or the CLI STDIO bridge, while connected
-          clients communicate with the control plane over SSE, WebSocket, or
+          <code>document.modelContext</code> via Chrome 160+ WebMCP
+          <code>Tool</code> instances (and <code>@w3c/webmcp-polyfill</code>)
+          and routes execution through the Web Worker. External AI clients can
+          connect to the official Stateless MCP server over Streamable HTTP
+          (<code>POST /mcp</code>) or STDIO (<code>shadow-claw mcp</code> with
+          tri-tier tool names <code>shadowclaw_server_*</code>,
+          <code>shadowclaw_local_*</code>, <code>shadowclaw_client_*</code>),
+          while connected clients communicate over SSE, WebSocket, or
           peer-to-peer WebRTC DataChannels.
         </p>
-        <pre><code># Connect an MCP-compatible desktop client over STDIO
-npx shadow-claw mcp
+        <pre
+          role="region"
+          aria-label="MCP and WebRTC listener commands"
+          tabindex="0"
+        ><code># Connect an MCP-compatible desktop client over STDIO
+npx shadow-claw mcp --workspace .
 
-# Start a direct peer-to-peer WebRTC listener
+# Start a headless peer agent or WebRTC listener
+npx shadow-claw agent listen
 npx shadow-claw webrtc listen</code></pre>
 
-        <h4>Static Publishing</h4>
+        <h3 class="section-subheading">
+          Static Publishing &amp; Modular Library Exports
+        </h3>
         <p>
           Content repositories use ShadowClaw's dual-root build pipeline to
-          combine the shared runtime bundles with their own pages, assets,
-          configuration, skills, and tools:
+          combine modular <code>/lib/</code> ESM exports and local
+          <code>&lt;script type="importmap"&gt;</code> injection with
+          Declarative Shadow DOM SSR (CLS &lt; 0.02), RSS/Atom/RDF feeds,
+          Brotli/Gzip pre-compression, automated template icon synthesis, and
+          their own pages, assets, configuration, skills, and tools:
         </p>
-        <pre><code># Start local development server on http://127.0.0.1:8888
+        <pre
+          role="region"
+          aria-label="Static publishing CLI commands"
+          tabindex="0"
+        ><code># Start local development server on http://127.0.0.1:8888
 npx shadow-claw dev
 
-# Or compile static production distribution into ./dist/public
-npx shadow-claw build --prod</code></pre>
+# Compile static production distribution into ./dist/public
+npx shadow-claw build --prod
 
-        <h4>Deployment Strategies</h4>
+# Compile a standalone single-file HTML distribution or regenerate icons
+npx shadow-claw build --single-file
+npx shadow-claw icons</code></pre>
+
+        <h3 class="section-subheading">
+          Deployment Strategies &amp; Architecture Patterns
+        </h3>
         <ul>
           <li>
             <strong>Engine repository:</strong>
             <a href="https://github.com/xt-ml/shadow-claw">xt-ml/shadow-claw</a>
-            is the full ShadowClaw application, CLI, server, and build
-            toolchain. Its own GitHub Pages deployment is the reference app at
+            is the full ShadowClaw application, CLI, server, modular ESM
+            library, and build toolchain. Its own GitHub Pages deployment is the
+            reference app at
             <a href="https://xt-ml.github.io/shadow-claw/"
               >xt-ml.github.io/shadow-claw</a
             >.
@@ -1864,11 +2902,23 @@ npx shadow-claw build --prod</code></pre>
             <a href="https://github.com/xt-ml/shadow-claw-daw"
               >shadow-claw-daw</a
             >
-            demonstrates an in-browser Digital Audio Workstation workbench,
-            direct-rendered top-level AudioContext execution, TC39 Signals, Web
-            Locks leader election, and 15 declarative
-            <code>scdaw_*</code> WebMCP audio tools for autonomous music
-            composition and high-speed offline WAV rendering.
+            demonstrates an in-browser Digital Audio Workstation workbench with
+            15 <code>&lt;shadow-claw-daw-*&gt;</code> Web Components, TC39
+            Signals, 50 declarative <code>scdaw_*</code> WebMCP tools, SoundFont
+            2 synthesis, Web MIDI I/O, FFT/STFT spectral &amp; WSOLA DSP, shared
+            <code>AudioHost</code> routing, and 16/24/32-bit offline WAV +
+            DAWproject rendering.
+          </li>
+          <li>
+            <strong>Creative Graphics &amp; Animation Suite pattern:</strong>
+            <a href="https://github.com/xt-ml/shadow-claw-draw"
+              >shadow-claw-draw</a
+            >
+            demonstrates a three-studio Vector (SVG), Bitmap (Canvas 2D), and
+            Animation suite with 15 <code>shadow-claw-draw-*</code> Web
+            Components, 36 declarative <code>scdraw_*</code> WebMCP tools,
+            Cross-Studio Bridge (<code>globalThis.__scdraw</code>), OPFS
+            storage, and GIF89a/APNG/Animated SVG/WebM/Sprite Sheet codecs.
           </li>
           <li>
             <strong>Hardware Sensory Workbench pattern:</strong>
@@ -1877,7 +2927,8 @@ npx shadow-claw build --prod</code></pre>
             >
             demonstrates integrating physical microcontroller hardware
             (TinyDuino, Bluegiga BLE112, KY-018 photoresistor) with Web
-            Bluetooth GATT and declarative WebMCP tools, exposing instant slash
+            Bluetooth GATT, Wokwi C-chip simulation, and 13 declarative
+            <code>tinyduino_*</code> WebMCP tools, exposing instant slash
             commands without LLM latency.
           </li>
           <li>
@@ -1906,6 +2957,12 @@ npx shadow-claw build --prod</code></pre>
     <footer class="site-footer" role="contentinfo">
       <div class="site-footer__links">
         <a href="https://xt-ml.github.io/">xt-ml.github.io</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="docs/README.md">Org Docs</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="llms.txt">llms.txt</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="sitemap.xml">Sitemap</a>
         <span class="sep" aria-hidden="true">·</span>
         <a href="https://github.com/xt-ml" target="_blank" rel="noopener"
           >GitHub Organization</a
