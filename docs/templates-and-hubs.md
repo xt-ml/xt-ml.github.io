@@ -17,6 +17,28 @@ Zero-install, zero-build standalone HTML distribution implementing ShadowClaw's 
 
 ---
 
+## WebVM Kiosk Appliances
+
+### [xeyes](https://xt-ml.github.io/xeyes/)
+
+- **Repo**: <https://github.com/xt-ml/xeyes>
+- **LLM Context**: <https://xt-ml.github.io/xeyes/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/xeyes/AGENTS.md>
+
+The classic X11 eye-tracking demo as an enforced, frameless ShadowClaw WebVM appliance.
+
+### [xcalc](https://xt-ml.github.io/xcalc/)
+
+- **Repo**: <https://github.com/xt-ml/xcalc>
+- **LLM Context**: <https://xt-ml.github.io/xcalc/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/xcalc/AGENTS.md>
+
+The classic X11 calculator as an enforced, frameless ShadowClaw WebVM appliance.
+
+Both kiosks provision Alpine and their X11 package with package-only networking, persist the VM disk, and then reboot with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools. Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
+
+---
+
 ## [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/)
 
 - **Repo**: <https://github.com/xt-ml/shadow-claw-template>

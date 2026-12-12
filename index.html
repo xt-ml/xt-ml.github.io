@@ -77,7 +77,7 @@
             "@type": "ItemList",
             "@id": "https://xt-ml.github.io/#projects",
             "name": "Published xt-ml Projects & Sites",
-            "numberOfItems": 9,
+            "numberOfItems": 11,
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -102,6 +102,38 @@
                 "position": 2,
                 "item": {
                   "@type": "WebApplication",
+                  "name": "xeyes",
+                  "description": "Classic X11 xeyes demo in an enforced frameless ShadowClaw WebVM kiosk, with package-only provisioning, runtime networking disabled, persistent storage, and exposed VM/X11 WebMCP tools.",
+                  "url": "https://xt-ml.github.io/xeyes/",
+                  "codeRepository": "https://github.com/xt-ml/xeyes",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "xcalc",
+                  "description": "Classic X11 xcalc calculator in an enforced frameless ShadowClaw WebVM kiosk, with package-only provisioning, runtime networking disabled, persistent storage, and exposed VM/X11 WebMCP tools.",
+                  "url": "https://xt-ml.github.io/xcalc/",
+                  "codeRepository": "https://github.com/xt-ml/xcalc",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebApplication",
                   "name": "ShadowClaw Single File",
                   "description": "Zero-install, zero-build standalone single-file HTML distribution of ShadowClaw powered by CDN modular ESM Import Maps, Tier 1 markdown page seeding, OPFS, just-bash, WebMCP, and in-browser or cloud AI.",
                   "url": "https://xt-ml.github.io/shadow-claw-single-file/",
@@ -116,7 +148,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 3,
+                "position": 5,
                 "item": {
                   "@type": "WebApplication",
                   "name": "ShadowClaw DAW",
@@ -134,7 +166,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 4,
+                "position": 6,
                 "item": {
                   "@type": "WebApplication",
                   "name": "ShadowClaw Draw",
@@ -152,7 +184,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 5,
+                "position": 7,
                 "item": {
                   "@type": "WebApplication",
                   "name": "TinyDuino LightMeter",
@@ -170,7 +202,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 6,
+                "position": 8,
                 "item": {
                   "@type": "SoftwareApplication",
                   "name": "ShadowClaw Template",
@@ -188,7 +220,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 7,
+                "position": 9,
                 "item": {
                   "@type": "SoftwareApplication",
                   "name": "ShadowClaw Agent CLI Weather",
@@ -206,7 +238,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 8,
+                "position": 10,
                 "item": {
                   "@type": "WebApplication",
                   "name": "Block Garden Knowledge Hub",
@@ -224,7 +256,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 9,
+                "position": 11,
                 "item": {
                   "@type": "WebApplication",
                   "name": "pwgen Knowledge Hub",
@@ -1259,7 +1291,7 @@
     <main id="main-content" role="main">
       <h2>Published Projects &amp; Sites</h2>
 
-      <!-- Group 1: Core Assistant & Standalone Runtimes -->
+      <!-- Core Assistant & Standalone Runtimes -->
       <section aria-labelledby="core-heading">
         <h3 id="core-heading" class="category-heading">
           <i class="material-icons" aria-hidden="true">smart_toy</i>
@@ -1487,55 +1519,9 @@
             </ul>
           </div>
         </article>
-
-        <!-- ShadowClaw Single File -->
-        <article
-          class="card outlined project-card"
-          aria-labelledby="proj-single-file"
-        >
-          <div class="project-card__header">
-            <h4 class="project-card__title" id="proj-single-file">
-              <a href="https://xt-ml.github.io/shadow-claw-single-file/"
-                >ShadowClaw Single File</a
-              >
-            </h4>
-            <div class="project-card__actions">
-              <a
-                href="https://xt-ml.github.io/shadow-claw-single-file/"
-                class="button text"
-                >Live App</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-single-file/blob/main/README.md"
-                class="button text"
-                >README</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-single-file"
-                class="button text"
-                >GitHub Repo</a
-              >
-            </div>
-          </div>
-          <p class="subtitle project-card__desc">
-            Zero-install, zero-build standalone single-file HTML distribution of
-            ShadowClaw (Tier 1 / Tier 3 architecture) bundling the Declarative
-            Shadow DOM shell, inline
-            <code>&lt;script type="text/markdown"&gt;</code> pages with
-            client-side dedenting/self-healing, and CDN-backed modular ESM
-            Import Maps (<code>unpkg</code> with automatic fallbacks to
-            <code>esm.sh</code> and <code>cdn.jsdelivr.net</code>),
-            off-main-thread Web Worker, OPFS + IndexedDB,
-            <code>just-bash</code>, WebMCP, and in-browser Transformers.js
-            (WebGPU/WASM), Chrome Prompt API, or cloud LLM providers, compiled
-            with <code>npx shadow-claw build --single-file</code>.
-          </p>
-        </article>
       </section>
 
-      <!-- Group 2: Interactive Creative & Hardware Workbenches -->
+      <!-- Interactive Creative & Hardware Workbenches -->
       <section aria-labelledby="workbenches-heading">
         <h3 id="workbenches-heading" class="category-heading">
           <i class="material-icons" aria-hidden="true">handyman</i>
@@ -2035,146 +2021,7 @@
         </article>
       </section>
 
-      <!-- Group 3: Starter Templates & Automated Pipelines -->
-      <section aria-labelledby="starters-heading">
-        <h3 id="starters-heading" class="category-heading">
-          <i class="material-icons" aria-hidden="true">alt_route</i>
-          <span>Starter Templates &amp; Automated Pipelines</span>
-        </h3>
-
-        <!-- ShadowClaw Template -->
-        <article
-          class="card outlined project-card"
-          aria-labelledby="proj-template"
-        >
-          <div class="project-card__header">
-            <h4 class="project-card__title" id="proj-template">
-              <a href="https://xt-ml.github.io/shadow-claw-template/"
-                >ShadowClaw Template</a
-              >
-            </h4>
-            <div class="project-card__actions">
-              <a
-                href="https://xt-ml.github.io/shadow-claw-template/"
-                class="button text"
-                >Live Preview</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-template/blob/main/README.md"
-                class="button text"
-                >README</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-template"
-                class="button text"
-                >GitHub Repo</a
-              >
-            </div>
-          </div>
-          <p class="subtitle project-card__desc">
-            Content-only starter repository (<code>pages/main/</code>,
-            <code>.agents/skills/</code>, <code>.agents/tools/</code>,
-            <code>.agents/scripts/</code>) for authoring and deploying static
-            websites, knowledge hubs, and custom agent skills with ShadowClaw.
-            Supports decoupled portable ESM scripts vs. presentation adapters,
-            declarative <code>shadow-claw.config.json</code> (site branding,
-            sidebar visibility, <code>enabledTools</code>, and deny-by-default
-            <code>customElements</code> allowlists &amp; domain security),
-            pretty-path routing (<code>routes.json</code>), skill/page purge
-            markers, zero-LLM <code>execution.type: "tools"</code> +
-            <code>$pipe</code> pipelines, RFC v0.2.0
-            <code>/.well-known/agent-skills/index.json</code> discovery, and
-            automated GitHub Actions deployment via
-            <code>npx shadow-claw build --prod</code>.
-          </p>
-
-          <div class="project-card__subpages">
-            <h5 class="project-card__subpages-heading">Published Pages:</h5>
-            <ul class="project-card__subpages-list">
-              <li>
-                <a href="https://xt-ml.github.io/shadow-claw-template/main/"
-                  >ShadowClaw Template</a
-                >
-                (<code>/main/</code>) — Starter landing page demonstrating how
-                markdown and HTML files authored in <code>pages/main/</code> are
-                automatically pre-rendered into a static site via GitHub
-                Actions.
-              </li>
-              <li>
-                <a
-                  href="https://xt-ml.github.io/shadow-claw-template/main/about/"
-                  >About</a
-                >
-                (<code>/main/about/</code>) — Overview page illustrating a
-                content-only static site structure and demonstrating inter-page
-                navigation within a ShadowClaw template project.
-              </li>
-              <li>
-                <a
-                  href="https://xt-ml.github.io/shadow-claw-template/main/memory/"
-                  >Agent Memory</a
-                >
-                (<code>/main/memory/</code>) — Template memory reference
-                outlining workspace conventions for skills, declarative JSON
-                tools, portable ESM scripts (<code>.agents/scripts/</code>), and
-                RFC v0.2.0 Agent Skills discovery.
-              </li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- ShadowClaw Agent CLI Weather -->
-        <article
-          class="card outlined project-card"
-          aria-labelledby="proj-weather"
-        >
-          <div class="project-card__header">
-            <h4 class="project-card__title" id="proj-weather">
-              <a href="https://xt-ml.github.io/shadow-claw-agent-cli-weather/"
-                >ShadowClaw Agent CLI Weather</a
-              >
-            </h4>
-            <div class="project-card__actions">
-              <a
-                href="https://xt-ml.github.io/shadow-claw-agent-cli-weather/"
-                class="button text"
-                >Live Site</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/README.md"
-                class="button text"
-                >README</a
-              >
-              <span class="sep" aria-hidden="true">·</span>
-              <a
-                href="https://github.com/xt-ml/shadow-claw-agent-cli-weather"
-                class="button text"
-                >GitHub Repo</a
-              >
-            </div>
-          </div>
-          <p class="subtitle project-card__desc">
-            Model-agnostic headless weather station, 1–16 day forecasting
-            engine, and outdoor operational advisor powered by
-            <code>shadow-claw agent</code>, Open-Meteo APIs (weather, air
-            quality, and geocoding), and Unix stream pipelines. Features
-            explicit <code>--tools</code> scoping, a 168-hour operational window
-            scanner (<code>bin/scan-window.mjs</code>), automated 6-hour GitHub
-            Actions briefings (local Transformers.js
-            <code>gemma-4-E2B-it-ONNX</code>), 4 declarative JavaScript tools
-            (<code>get_current_weather</code>,
-            <code>get_weather_forecast</code>, <code>get_air_quality</code>,
-            <code>lookup_location_coords</code>), and RFC v0.2.0
-            <code>/.well-known/agent-skills/index.json</code> discovery
-            compatible with <code>npx shadow-claw agent import</code>.
-          </p>
-        </article>
-      </section>
-
-      <!-- Group 4: Interactive Knowledge Hubs -->
+      <!-- Interactive Knowledge Hubs -->
       <section aria-labelledby="hubs-heading">
         <h3 id="hubs-heading" class="category-heading">
           <i class="material-icons" aria-hidden="true">menu_book</i>
@@ -2463,6 +2310,329 @@
         </article>
       </section>
 
+      <!-- Starter Templates & Automated Pipelines -->
+      <section aria-labelledby="starters-heading">
+        <h3 id="starters-heading" class="category-heading">
+          <i class="material-icons" aria-hidden="true">alt_route</i>
+          <span>Starter Templates &amp; Automated Pipelines</span>
+        </h3>
+
+        <!-- ShadowClaw Template -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-template"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-template">
+              <a href="https://xt-ml.github.io/shadow-claw-template/"
+                >ShadowClaw Template</a
+              >
+            </h4>
+            <div class="project-card__actions">
+              <a
+                href="https://xt-ml.github.io/shadow-claw-template/"
+                class="button text"
+                >Live Preview</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-template/blob/main/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-template"
+                class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            Content-only starter repository (<code>pages/main/</code>,
+            <code>.agents/skills/</code>, <code>.agents/tools/</code>,
+            <code>.agents/scripts/</code>) for authoring and deploying static
+            websites, knowledge hubs, and custom agent skills with ShadowClaw.
+            Supports decoupled portable ESM scripts vs. presentation adapters,
+            declarative <code>shadow-claw.config.json</code> (site branding,
+            sidebar visibility, <code>enabledTools</code>, and deny-by-default
+            <code>customElements</code> allowlists &amp; domain security),
+            pretty-path routing (<code>routes.json</code>), skill/page purge
+            markers, zero-LLM <code>execution.type: "tools"</code> +
+            <code>$pipe</code> pipelines, RFC v0.2.0
+            <code>/.well-known/agent-skills/index.json</code> discovery, and
+            automated GitHub Actions deployment via
+            <code>npx shadow-claw build --prod</code>.
+          </p>
+
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">Published Pages:</h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                <a href="https://xt-ml.github.io/shadow-claw-template/main/"
+                  >ShadowClaw Template</a
+                >
+                (<code>/main/</code>) — Starter landing page demonstrating how
+                markdown and HTML files authored in <code>pages/main/</code> are
+                automatically pre-rendered into a static site via GitHub
+                Actions.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-template/main/about/"
+                  >About</a
+                >
+                (<code>/main/about/</code>) — Overview page illustrating a
+                content-only static site structure and demonstrating inter-page
+                navigation within a ShadowClaw template project.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-template/main/memory/"
+                  >Agent Memory</a
+                >
+                (<code>/main/memory/</code>) — Template memory reference
+                outlining workspace conventions for skills, declarative JSON
+                tools, portable ESM scripts (<code>.agents/scripts/</code>), and
+                RFC v0.2.0 Agent Skills discovery.
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ShadowClaw Agent CLI Weather -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-weather"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-weather">
+              <a href="https://xt-ml.github.io/shadow-claw-agent-cli-weather/"
+                >ShadowClaw Agent CLI Weather</a
+              >
+            </h4>
+            <div class="project-card__actions">
+              <a
+                href="https://xt-ml.github.io/shadow-claw-agent-cli-weather/"
+                class="button text"
+                >Live Site</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-agent-cli-weather"
+                class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            Model-agnostic headless weather station, 1–16 day forecasting
+            engine, and outdoor operational advisor powered by
+            <code>shadow-claw agent</code>, Open-Meteo APIs (weather, air
+            quality, and geocoding), and Unix stream pipelines. Features
+            explicit <code>--tools</code> scoping, a 168-hour operational window
+            scanner (<code>bin/scan-window.mjs</code>), automated 6-hour GitHub
+            Actions briefings (local Transformers.js
+            <code>gemma-4-E2B-it-ONNX</code>), 4 declarative JavaScript tools
+            (<code>get_current_weather</code>,
+            <code>get_weather_forecast</code>, <code>get_air_quality</code>,
+            <code>lookup_location_coords</code>), and RFC v0.2.0
+            <code>/.well-known/agent-skills/index.json</code> discovery
+            compatible with <code>npx shadow-claw agent import</code>.
+          </p>
+        </article>
+      </section>
+
+      <!-- Kiosk Mode -->
+      <section aria-labelledby="kiosk-mode-heading">
+        <h3 id="kiosk-mode-heading" class="category-heading">
+          <i class="material-icons" aria-hidden="true">fullscreen</i>
+          <span>Kiosk Mode</span>
+        </h3>
+
+        <!-- xeyes -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-xeyes"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-xeyes">
+              <a href="https://xt-ml.github.io/xeyes/">xeyes</a>
+            </h4>
+            <div class="project-card__actions">
+              <a href="https://xt-ml.github.io/xeyes/" class="button text"
+                >Launch Kiosk</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://xt-ml.github.io/xeyes/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://github.com/xt-ml/xeyes" class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            The classic X11 <code>xeyes</code> application packaged as an
+            enforced, frameless ShadowClaw WebVM kiosk. It boots Alpine Linux,
+            allows network access only while the recipe installs the package,
+            persists the VM disk, then reboots with runtime networking disabled.
+            The X11 window remains available to agents through the exposed
+            <code>vm_status</code>, <code>x11_list_windows</code>,
+            <code>x11_wait_for_window</code>, <code>x11_screenshot</code>, and
+            <code>x11_interact</code> WebMCP tools.
+          </p>
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">Kiosk Controls:</h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                Press <code>Ctrl+Shift+Alt+K</code> or visit
+                <a href="https://xt-ml.github.io/xeyes/?kiosk=0"
+                  ><code>?kiosk=0</code></a
+                >
+                to leave kiosk mode and reveal the fallback site.
+              </li>
+              <li>
+                <a href="https://xt-ml.github.io/xeyes/AGENTS.md"
+                  >Agent Guide</a
+                >
+                ·
+                <a href="https://xt-ml.github.io/xeyes/llms.txt">LLM Context</a>
+                ·
+                <a
+                  href="https://xt-ml.github.io/xeyes/.well-known/agent-skills/index.json"
+                  >Agent Skills Index</a
+                >
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- xcalc -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-xcalc"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-xcalc">
+              <a href="https://xt-ml.github.io/xcalc/">xcalc</a>
+            </h4>
+            <div class="project-card__actions">
+              <a href="https://xt-ml.github.io/xcalc/" class="button text"
+                >Launch Kiosk</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://xt-ml.github.io/xcalc/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://github.com/xt-ml/xcalc" class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            The classic X11 <code>xcalc</code> calculator packaged as an
+            enforced, frameless ShadowClaw WebVM kiosk. It boots Alpine Linux,
+            allows network access only while the recipe installs the package,
+            persists the VM disk, then reboots with runtime networking disabled.
+            The X11 window remains available to agents through the exposed
+            <code>vm_status</code>, <code>x11_list_windows</code>,
+            <code>x11_wait_for_window</code>, <code>x11_screenshot</code>, and
+            <code>x11_interact</code> WebMCP tools.
+          </p>
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">Kiosk Controls:</h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                Press <code>Ctrl+Shift+Alt+K</code> or visit
+                <a href="https://xt-ml.github.io/xcalc/?kiosk=0"
+                  ><code>?kiosk=0</code></a
+                >
+                to leave kiosk mode and reveal the fallback site.
+              </li>
+              <li>
+                <a href="https://xt-ml.github.io/xcalc/AGENTS.md"
+                  >Agent Guide</a
+                >
+                ·
+                <a href="https://xt-ml.github.io/xcalc/llms.txt">LLM Context</a>
+                ·
+                <a
+                  href="https://xt-ml.github.io/xcalc/.well-known/agent-skills/index.json"
+                  >Agent Skills Index</a
+                >
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- Single File Mode -->
+      <section aria-labelledby="single-file-mode-heading">
+        <h3 id="single-file-mode-heading" class="category-heading">
+          <i class="material-icons" aria-hidden="true">description</i>
+          <span>Single File Mode</span>
+        </h3>
+
+        <!-- ShadowClaw Single File -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-single-file"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-single-file">
+              <a href="https://xt-ml.github.io/shadow-claw-single-file/"
+                >ShadowClaw Single File</a
+              >
+            </h4>
+            <div class="project-card__actions">
+              <a
+                href="https://xt-ml.github.io/shadow-claw-single-file/"
+                class="button text"
+                >Live App</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-single-file/blob/main/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-single-file"
+                class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            Zero-install, zero-build standalone single-file HTML distribution of
+            ShadowClaw (Tier 1 / Tier 3 architecture) bundling the Declarative
+            Shadow DOM shell, inline
+            <code>&lt;script type="text/markdown"&gt;</code> pages with
+            client-side dedenting/self-healing, and CDN-backed modular ESM
+            Import Maps (<code>unpkg</code> with automatic fallbacks to
+            <code>esm.sh</code> and <code>cdn.jsdelivr.net</code>),
+            off-main-thread Web Worker, OPFS + IndexedDB,
+            <code>just-bash</code>, WebMCP, and in-browser Transformers.js
+            (WebGPU/WASM), Chrome Prompt API, or cloud LLM providers, compiled
+            with <code>npx shadow-claw build --single-file</code>.
+          </p>
+        </article>
+      </section>
+
       <!-- Section: ShadowClaw Deep Dive & Static Publishing -->
       <section aria-labelledby="publishing-heading">
         <h2 id="publishing-heading">
@@ -2491,14 +2661,23 @@
               Safari on an iPad to launching Chromium inside Firefox and running
               ShadowClaw inside ShadowClaw—while agents inspect and drive
               windows via <code>x11_screenshot</code> and
-              <code>x11_interact</code>.
+              <code>x11_interact</code>. The dedicated <code>xeyes</code> and
+              <code>xcalc</code> appliances enforce a frameless kiosk, allow
+              networking only during package provisioning, and disable it at
+              runtime; use <code>Ctrl+Shift+Alt+K</code> or
+              <code>?kiosk=0</code> to exit.
             </p>
             <p class="feature-item__links">
+              <a href="https://xt-ml.github.io/xeyes/">xeyes Kiosk</a>
+              ·
+              <a href="https://xt-ml.github.io/xcalc/">xcalc Kiosk</a>
+              ·
               <a href="https://www.youtube.com/watch?v=hZX_M7Sge_I"
                 >YouTube Demo</a
               >
               ·
-              <a href="https://xt-ml.github.io/shadow-claw/docs/subsystems/vm.md"
+              <a
+                href="https://xt-ml.github.io/shadow-claw/docs/subsystems/vm.md"
                 >WebVM Docs</a
               >
             </p>
@@ -2533,14 +2712,15 @@
               Unified Smart Home &amp; Local-Network IoT Command Centers
             </h4>
             <p class="feature-item__desc">
-              Connect multiple local-network Streamable HTTP MCP servers (such as
-              Matter multi-color lights/plugs and Belkin WeMo UPnP switches) to
-              custom Web Component dashboards with debounced
+              Connect multiple local-network Streamable HTTP MCP servers (such
+              as Matter multi-color lights/plugs and Belkin WeMo UPnP switches)
+              to custom Web Component dashboards with debounced
               brightness/RGB/color-temperature sliders, scene presets, group
               addressing, in-chat A2UI v1.0 switchboards,
               <code>BroadcastChannel</code> worker-to-DOM sync, and declarative
-              slash commands served over local HTTPS
-              (<code>shadow-claw serve --https</code>).
+              slash commands served over local HTTPS (<code
+                >shadow-claw serve --https</code
+              >).
             </p>
             <p class="feature-item__links">
               <a
@@ -2590,8 +2770,8 @@
             <p class="feature-item__desc">
               Run private Transformers.js (<code>Qwen3-0.6B-ONNX</code>,
               <code>gemma-4-E2B-it-ONNX</code>), Llamafile, or Ollama agents
-              offline in the browser or terminal (<code>shadow-claw agent</code>)
-              with Unix stdin/stdout piping, multimodal file attachments
+              offline in the browser or terminal (<code>shadow-claw agent</code
+              >) with Unix stdin/stdout piping, multimodal file attachments
               (<code>-f</code>), Shared Model Cache, and automated GitHub
               Actions briefings.
             </p>
@@ -2616,8 +2796,9 @@
               bouncing audio (<code>ShadowClaw DAW</code>, including live WebVM
               bus capture via shared <code>AudioHost</code>), creating
               vector/bitmap animations (<code>ShadowClaw Draw</code>), and
-              streaming telemetry from physical microcontrollers
-              (<code>TinyDuino LightMeter</code>).
+              streaming telemetry from physical microcontrollers (<code
+                >TinyDuino LightMeter</code
+              >).
             </p>
             <p class="feature-item__links">
               <a href="https://xt-ml.github.io/shadow-claw-daw/">DAW</a>
@@ -2661,9 +2842,9 @@
             </h4>
             <p class="feature-item__desc">
               Package an entire AI assistant, custom theme, inline Markdown
-              pages, and memory into a single standalone HTML file
-              (<code>npx shadow-claw build --single-file</code>), or share
-              complete project state directly via compressed
+              pages, and memory into a single standalone HTML file (<code
+                >npx shadow-claw build --single-file</code
+              >), or share complete project state directly via compressed
               <code>#file=</code> / <code>?file=</code> URLs with zero backend
               required.
             </p>
@@ -2930,6 +3111,18 @@ npx shadow-claw icons</code></pre>
             Bluetooth GATT, Wokwi C-chip simulation, and 13 declarative
             <code>tinyduino_*</code> WebMCP tools, exposing instant slash
             commands without LLM latency.
+          </li>
+          <li>
+            <strong>Kiosk mode deployment pattern:</strong>
+            <a href="https://github.com/xt-ml/xeyes">xeyes</a> and
+            <a href="https://github.com/xt-ml/xcalc">xcalc</a> package classic
+            X11 applications as enforced, frameless ShadowClaw WebVM appliances.
+            Each repository uses a portable Alpine recipe to provision its
+            package with package-only network access, persist the VM disk, and
+            reboot with runtime networking disabled while keeping VM/X11 WebMCP
+            tools available for inspection, screenshots, and interaction. Press
+            <code>Ctrl+Shift+Alt+K</code> or use <code>?kiosk=0</code> to bypass
+            the kiosk and reveal the fallback site.
           </li>
           <li>
             <strong>Single-file distribution pattern:</strong>
