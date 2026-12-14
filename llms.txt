@@ -34,7 +34,7 @@ Zero-install CLI entry points:
 
 Use cases & live demos:
 
-- Browser-inside-a-browser & mobile X11 Linux (Unkernel Alpine WebVM + Chromium/ShadowClaw inside Firefox, `xeyes` in mobile iPad Safari): [xeyes Kiosk](https://xt-ml.github.io/xeyes/) · [xcalc Kiosk](https://xt-ml.github.io/xcalc/) · [YouTube Demo](https://www.youtube.com/watch?v=hZX_M7Sge_I). Kiosk mode is enforced and frameless; use `Ctrl+Shift+Alt+K` or `?kiosk=0` to exit.
+- Browser-inside-a-browser & mobile X11 Linux (Unkernel Alpine WebVM + Chromium/ShadowClaw inside Firefox, `xeyes` in mobile iPad Safari): [xeyes Kiosk](https://xt-ml.github.io/xeyes/) · [xcalc Kiosk](https://xt-ml.github.io/xcalc/) · [LibreOffice Kiosk](https://xt-ml.github.io/libreoffice/) · [YouTube Demo](https://www.youtube.com/watch?v=hZX_M7Sge_I). Kiosk mode is enforced and frameless; use `Ctrl+Shift+Alt+K` or `?kiosk=0` to exit.
 - Multi-instance P2P agent swarms & scheduled cron loops (WebRTC DataChannels, `spawn_subagent`, Peer Rooms): [YouTube Demo](https://www.youtube.com/watch?v=h1les1A3gcg)
 - Unified smart home & local-network IoT command centers (dual Matter & Belkin WeMo Streamable HTTP MCP servers, debounced sliders, A2UI switchboards, `BroadcastChannel` sync, local HTTPS)
 - Static personal blogs, portfolios & Knowledge Hubs (DSD SSR, RSS/Atom/RDF feeds with route allow/deny lists, SEO/OG tags, optional hidden-sidebar reader mode)
@@ -48,6 +48,7 @@ Use cases & live demos:
 - [ShadowClaw](https://xt-ml.github.io/shadow-claw/llms.txt): Live at `https://xt-ml.github.io/shadow-claw/` · Repo `https://github.com/xt-ml/shadow-claw`
 - [xeyes](https://xt-ml.github.io/xeyes/llms.txt): Frameless ShadowClaw WebVM/X11 kiosk with package-only provisioning and runtime networking disabled · Live at `https://xt-ml.github.io/xeyes/` · Repo `https://github.com/xt-ml/xeyes`
 - [xcalc](https://xt-ml.github.io/xcalc/llms.txt): Frameless ShadowClaw WebVM/X11 kiosk with package-only provisioning and runtime networking disabled · Live at `https://xt-ml.github.io/xcalc/` · Repo `https://github.com/xt-ml/xcalc`
+- [LibreOffice](https://xt-ml.github.io/libreoffice/llms.txt): Native LibreOffice in a frameless WebVM/X11 kiosk with persistent storage, package-only provisioning, and runtime networking disabled · Live at `https://xt-ml.github.io/libreoffice/` · Repo `https://github.com/xt-ml/libreoffice`
 - [ShadowClaw Single File](https://xt-ml.github.io/shadow-claw-single-file/): Standalone single-file HTML distribution · [README](https://xt-ml.github.io/shadow-claw-single-file/README.md) · Repo `https://github.com/xt-ml/shadow-claw-single-file`
 - [ShadowClaw DAW](https://xt-ml.github.io/shadow-claw-daw/llms.txt): In-browser DAW (15 `<shadow-claw-daw-*>` components, 50 `scdaw_*` tools, SoundFont 2, Web MIDI, spectral/WSOLA DSP, shared `AudioHost`) · Live at `https://xt-ml.github.io/shadow-claw-daw/` · Repo `https://github.com/xt-ml/shadow-claw-daw`
 - [ShadowClaw Draw](https://xt-ml.github.io/shadow-claw-draw/llms.txt): Vector/Bitmap/Animation suite (15 `shadow-claw-draw-*` components, 36 `scdraw_*` tools, Inkscape/GIMP/GIFWorks codecs) · Live at `https://xt-ml.github.io/shadow-claw-draw/` · Repo `https://github.com/xt-ml/shadow-claw-draw`

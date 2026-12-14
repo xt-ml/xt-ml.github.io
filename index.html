@@ -77,7 +77,7 @@
             "@type": "ItemList",
             "@id": "https://xt-ml.github.io/#projects",
             "name": "Published xt-ml Projects & Sites",
-            "numberOfItems": 11,
+            "numberOfItems": 12,
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -267,6 +267,22 @@
                   "operatingSystem": "Web, Linux, macOS, Windows",
                   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
                   "screenshot": "https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_pwgen-knowledge-hub-1024x768.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "LibreOffice",
+                  "description": "LibreOffice running in a frameless ShadowClaw WebVM kiosk with an Alpine Linux guest, persistent disk, package-only provisioning, and VM/X11 WebMCP tools.",
+                  "url": "https://xt-ml.github.io/libreoffice/",
+                  "codeRepository": "https://github.com/xt-ml/libreoffice",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
                   "publisher": {
                     "@id": "https://xt-ml.github.io/#organization"
                   }
@@ -2577,6 +2593,62 @@
             </ul>
           </div>
         </article>
+
+        <!-- LibreOffice -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-libreoffice"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-libreoffice">
+              <a href="https://xt-ml.github.io/libreoffice/">LibreOffice</a>
+            </h4>
+            <div class="project-card__actions">
+              <a href="https://xt-ml.github.io/libreoffice/" class="button text"
+                >Launch Kiosk</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://xt-ml.github.io/libreoffice/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://github.com/xt-ml/libreoffice" class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            LibreOffice runs as a native X11 application in a frameless
+            ShadowClaw WebVM kiosk. The first start downloads and installs its
+            packages, which may take several minutes. The VM disk persists
+            between visits; networking is limited to provisioning and disabled
+            at runtime. Agents can inspect and interact with the window using
+            VM/X11 WebMCP tools.
+          </p>
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">Kiosk Controls:</h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                Press <code>Ctrl+Shift+Alt+K</code> or visit
+                <a href="https://xt-ml.github.io/libreoffice/?kiosk=0"
+                  ><code>?kiosk=0</code></a
+                >
+                to leave kiosk mode; use Launch LibreOffice to return.
+              </li>
+              <li>
+                <a href="https://xt-ml.github.io/libreoffice/AGENTS.md"
+                  >Agent Guide</a
+                >
+                ·
+                <a href="https://xt-ml.github.io/libreoffice/llms.txt"
+                  >LLM Context</a
+                >
+              </li>
+            </ul>
+          </div>
+        </article>
       </section>
 
       <!-- Single File Mode -->
@@ -2662,15 +2734,19 @@
               ShadowClaw inside ShadowClaw—while agents inspect and drive
               windows via <code>x11_screenshot</code> and
               <code>x11_interact</code>. The dedicated <code>xeyes</code> and
-              <code>xcalc</code> appliances enforce a frameless kiosk, allow
-              networking only during package provisioning, and disable it at
-              runtime; use <code>Ctrl+Shift+Alt+K</code> or
+              <code>xcalc</code> and LibreOffice appliances enforce a frameless
+              kiosk, allow networking only during package provisioning, and
+              disable it at runtime; use <code>Ctrl+Shift+Alt+K</code> or
               <code>?kiosk=0</code> to exit.
             </p>
             <p class="feature-item__links">
               <a href="https://xt-ml.github.io/xeyes/">xeyes Kiosk</a>
               ·
               <a href="https://xt-ml.github.io/xcalc/">xcalc Kiosk</a>
+              ·
+              <a href="https://xt-ml.github.io/libreoffice/"
+                >LibreOffice Kiosk</a
+              >
               ·
               <a href="https://www.youtube.com/watch?v=hZX_M7Sge_I"
                 >YouTube Demo</a
@@ -3114,15 +3190,17 @@ npx shadow-claw icons</code></pre>
           </li>
           <li>
             <strong>Kiosk mode deployment pattern:</strong>
-            <a href="https://github.com/xt-ml/xeyes">xeyes</a> and
-            <a href="https://github.com/xt-ml/xcalc">xcalc</a> package classic
-            X11 applications as enforced, frameless ShadowClaw WebVM appliances.
-            Each repository uses a portable Alpine recipe to provision its
-            package with package-only network access, persist the VM disk, and
-            reboot with runtime networking disabled while keeping VM/X11 WebMCP
-            tools available for inspection, screenshots, and interaction. Press
-            <code>Ctrl+Shift+Alt+K</code> or use <code>?kiosk=0</code> to bypass
-            the kiosk and reveal the fallback site.
+            <a href="https://github.com/xt-ml/xeyes">xeyes</a>,
+            <a href="https://github.com/xt-ml/xcalc">xcalc</a>, and
+            <a href="https://github.com/xt-ml/libreoffice">LibreOffice</a>
+            package X11 applications as enforced, frameless ShadowClaw WebVM
+            appliances. Each repository uses a portable Alpine recipe to
+            provision its package with package-only network access, persist the
+            VM disk, and reboot with runtime networking disabled while keeping
+            VM/X11 WebMCP tools available for inspection, screenshots, and
+            interaction. Press <code>Ctrl+Shift+Alt+K</code> or use
+            <code>?kiosk=0</code> to bypass the kiosk and reveal the fallback
+            site.
           </li>
           <li>
             <strong>Single-file distribution pattern:</strong>

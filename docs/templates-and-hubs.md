@@ -35,7 +35,15 @@ The classic X11 eye-tracking demo as an enforced, frameless ShadowClaw WebVM app
 
 The classic X11 calculator as an enforced, frameless ShadowClaw WebVM appliance.
 
-Both kiosks provision Alpine and their X11 package with package-only networking, persist the VM disk, and then reboot with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools. Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
+### [LibreOffice](https://xt-ml.github.io/libreoffice/)
+
+- **Repo**: <https://github.com/xt-ml/libreoffice>
+- **LLM Context**: <https://xt-ml.github.io/libreoffice/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/libreoffice/AGENTS.md>
+
+Native LibreOffice in a frameless ShadowClaw WebVM kiosk. Initial package downloads and installation may take several minutes.
+
+These kiosks provision Alpine and their X11 packages with package-only networking, persist the VM disk, and then run with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools. Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
 
 ---
 

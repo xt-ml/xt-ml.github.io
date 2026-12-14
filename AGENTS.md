@@ -10,10 +10,10 @@ Static GitHub Pages root portal for the **xt-ml** organization. There is no buil
 
 - `index.html` — Main organization portal page (Material Design Lite tokens, Open Graph/Twitter meta tags, Schema.org JSON-LD `@graph`, and interactive theme drawer)
 - `README.md` — GitHub repository overview, flagship ShadowClaw summary, and project directory table
-- `llms.txt` — Machine-readable LLM discovery index pointing to full URLs across all 11 projects
+- `llms.txt` — Machine-readable LLM discovery index pointing to full URLs across all 12 projects
 - `AGENTS.md` — This file (agent conventions and cross-file sync guardrails)
 - `docs/` — Modular organization-level guides (`README.md`, `shadow-claw.md`, `workbenches.md`, `templates-and-hubs.md`, `discovery-and-protocols.md`)
-- `sitemap.xml` — XML `<sitemapindex>` referencing `sitemap-portal.xml` and the 8 auto-generated `https://xt-ml.github.io/<project>/sitemap.xml` sitemaps
+- `sitemap.xml` — XML `<sitemapindex>` referencing `sitemap-portal.xml` and the 9 auto-generated `https://xt-ml.github.io/<project>/sitemap.xml` sitemaps
 - `sitemap-portal.xml` — Portal `<urlset>` covering root portal pages, `docs/*.md`, `llms.txt`, `AGENTS.md`, `shadow-claw-single-file/`, and `<image:image>` screenshot URLs (`<lastmod>` is intentionally omitted since this repo is hand-maintained without a build pipeline)
 - `robots.txt` — Crawler rules pointing to `https://xt-ml.github.io/sitemap.xml`
 - `404.html`, `.nojekyll`, `google82a27a3b006d2d97.html` — Static hosting metadata
@@ -38,7 +38,7 @@ When adding, renaming, or updating a published project or route:
 - **ShadowClaw Draw**: **15** `<shadow-claw-draw-*>` Web Components vs. **36** `scdraw_*` WebMCP tools.
 - **TinyDuino LightMeter**: `<shadow-claw-light-meter-control-panel>` Web Component vs. **13** `tinyduino_*` WebMCP tools.
 - **ShadowClaw Single File**: Avoid hardcoding volatile HTML byte sizes in descriptions (bundle size varies per ShadowClaw release).
-- **Published `llms.txt` availability**: The 9 ShadowClaw-built sites with root `llms.txt` are `shadow-claw`, `xeyes`, `xcalc`, `shadow-claw-daw`, `shadow-claw-draw`, `shadow-claw-light-meter`, `shadow-claw-template`, `block-garden-knowledge-hub`, and `pwgen-knowledge-hub`. Link `shadow-claw-single-file` and `shadow-claw-agent-cli-weather` via their live URLs, `README.md`, and `/.well-known/agent-skills/index.json`.
+- **Published `llms.txt` availability**: The 10 ShadowClaw-built sites with root `llms.txt` are `shadow-claw`, `xeyes`, `xcalc`, `libreoffice`, `shadow-claw-daw`, `shadow-claw-draw`, `shadow-claw-light-meter`, `shadow-claw-template`, `block-garden-knowledge-hub`, and `pwgen-knowledge-hub`. Link `shadow-claw-single-file` and `shadow-claw-agent-cli-weather` via their live URLs, `README.md`, and `/.well-known/agent-skills/index.json`.
 
 ## Upstream Child Project References
 
@@ -47,6 +47,7 @@ When adding, renaming, or updating a published project or route:
 | ShadowClaw                   | <https://xt-ml.github.io/shadow-claw/AGENTS.md>                              | <https://xt-ml.github.io/shadow-claw/llms.txt>                               |
 | xeyes                        | <https://xt-ml.github.io/xeyes/AGENTS.md>                                    | <https://xt-ml.github.io/xeyes/llms.txt>                                     |
 | xcalc                        | <https://xt-ml.github.io/xcalc/AGENTS.md>                                    | <https://xt-ml.github.io/xcalc/llms.txt>                                     |
+| LibreOffice                  | <https://xt-ml.github.io/libreoffice/AGENTS.md>                              | <https://xt-ml.github.io/libreoffice/llms.txt>                               |
 | ShadowClaw Single File       | —                                                                            | <https://xt-ml.github.io/shadow-claw-single-file/README.md>                  |
 | ShadowClaw DAW               | <https://xt-ml.github.io/shadow-claw-daw/AGENTS.md>                          | <https://xt-ml.github.io/shadow-claw-daw/llms.txt>                           |
 | ShadowClaw Draw              | <https://xt-ml.github.io/shadow-claw-draw/AGENTS.md>                         | <https://xt-ml.github.io/shadow-claw-draw/llms.txt>                          |

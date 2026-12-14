@@ -1,6 +1,6 @@
 # Discovery Endpoints & Protocols
 
-> Machine-readable discovery directory across all 11 published `xt-ml` / `kherrick` ShadowClaw sites.
+> Machine-readable discovery directory across all 12 published `xt-ml` / `kherrick` ShadowClaw sites.
 
 ## Project Discovery Matrix
 
@@ -9,6 +9,7 @@
 | **ShadowClaw**                   | <https://xt-ml.github.io/shadow-claw/>                   | <https://xt-ml.github.io/shadow-claw/llms.txt>                   | <https://xt-ml.github.io/shadow-claw/.well-known/agent-skills/index.json>                   |
 | **xeyes**                        | <https://xt-ml.github.io/xeyes/>                         | <https://xt-ml.github.io/xeyes/llms.txt>                         | <https://xt-ml.github.io/xeyes/.well-known/agent-skills/index.json>                         |
 | **xcalc**                        | <https://xt-ml.github.io/xcalc/>                         | <https://xt-ml.github.io/xcalc/llms.txt>                         | <https://xt-ml.github.io/xcalc/.well-known/agent-skills/index.json>                         |
+| **LibreOffice**                  | <https://xt-ml.github.io/libreoffice/>                   | <https://xt-ml.github.io/libreoffice/llms.txt>                   | —                                                                                           |
 | **ShadowClaw Single File**       | <https://xt-ml.github.io/shadow-claw-single-file/>       | —                                                                | <https://xt-ml.github.io/shadow-claw-single-file/.well-known/agent-skills/index.json>       |
 | **ShadowClaw DAW**               | <https://xt-ml.github.io/shadow-claw-daw/>               | <https://xt-ml.github.io/shadow-claw-daw/llms.txt>               | <https://xt-ml.github.io/shadow-claw-daw/.well-known/agent-skills/index.json>               |
 | **ShadowClaw Draw**              | <https://xt-ml.github.io/shadow-claw-draw/>              | <https://xt-ml.github.io/shadow-claw-draw/llms.txt>              | <https://xt-ml.github.io/shadow-claw-draw/.well-known/agent-skills/index.json>              |
