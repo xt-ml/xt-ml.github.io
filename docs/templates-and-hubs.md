@@ -41,9 +41,33 @@ The classic X11 calculator as an enforced, frameless ShadowClaw WebVM appliance.
 - **LLM Context**: <https://xt-ml.github.io/libreoffice/llms.txt>
 - **Agent Guide**: <https://xt-ml.github.io/libreoffice/AGENTS.md>
 
-Native LibreOffice in a frameless ShadowClaw WebVM kiosk. Initial package downloads and installation may take several minutes.
+Native LibreOffice in a frameless ShadowClaw WebVM kiosk (persistent `libreoffice` disk namespace). Initial package downloads and installation may take several minutes. Supports `--headless` conversions (`--convert-to`, `--cat` with `-env:UserInstallation=file:///tmp/lo-cli`) in the VM terminal.
 
-These kiosks provision Alpine and their X11 packages with package-only networking, persist the VM disk, and then run with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools. Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
+### [Scribus](https://xt-ml.github.io/scribus/)
+
+- **Repo**: <https://github.com/xt-ml/scribus>
+- **LLM Context**: <https://xt-ml.github.io/scribus/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/scribus/AGENTS.md>
+
+Native Scribus desktop publishing suite in a frameless ShadowClaw WebVM kiosk (persistent `scribus` disk namespace). Initial package downloads and installation may take several minutes. Supports `scribus -g -py script.py` Python-scripted automation in the VM terminal alongside the running X11 `DISPLAY`.
+
+### [GIMP](https://xt-ml.github.io/gimp/)
+
+- **Repo**: <https://github.com/xt-ml/gimp>
+- **LLM Context**: <https://xt-ml.github.io/gimp/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/gimp/AGENTS.md>
+
+Native GIMP 3 raster image editor in a frameless ShadowClaw WebVM kiosk (persistent `gimp` disk namespace). Initial package downloads and installation may take several minutes. Includes `gimp-console` (`--batch-interpreter=python-fu-eval` / Script-Fu `-b ... --quit`) for headless batch execution in the VM terminal.
+
+### [Inkscape](https://xt-ml.github.io/inkscape/)
+
+- **Repo**: <https://github.com/xt-ml/inkscape>
+- **LLM Context**: <https://xt-ml.github.io/inkscape/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/inkscape/AGENTS.md>
+
+Native Inkscape vector graphics editor in a frameless ShadowClaw WebVM kiosk (persistent `inkscape` disk namespace). Initial package downloads and installation may take several minutes. Supports headless `--export-type`, `--query-*`, `--actions`, and `--shell` pipelines in the VM terminal.
+
+These kiosks provision Alpine and their X11 packages with package-only networking, persist the VM disk, and then run with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools (plus `terminal_read` and `terminal_send` on LibreOffice, Scribus, GIMP, and Inkscape). Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
 
 ---
 
@@ -74,6 +98,17 @@ Model-agnostic headless weather station, 1–16 day forecasting engine, and outd
 - **Precision Tool Scoping & Unix Pipes**: Ingestion runs with `--tools "fetch_url"`, while downstream synthesis uses `--tools none` (`./bin/weather-now.sh | ./bin/weather-ask.sh "..."`).
 - **Operational Window Scanner & Automation**: `bin/scan-window.mjs` scans 168+ forecast hours against custom criteria; GitHub Actions cron publishes briefings every 6 hours using local Transformers.js (`onnx-community/gemma-4-E2B-it-ONNX`).
 - **4 Declarative Tools**: `get_current_weather`, `get_weather_forecast`, `get_air_quality`, and `lookup_location_coords`, importable into any workspace via `npx shadow-claw agent import https://xt-ml.github.io/shadow-claw-agent-cli-weather/`.
+
+---
+
+## [News Summary](https://kherrick.github.io/news-summary/)
+
+- **Repo**: <https://github.com/kherrick/news-summary>
+- **README**: <https://github.com/kherrick/news-summary/blob/main/README.md>
+
+Headless news aggregation, automatic deduplication, and thematic clustering pipeline powered by `shadow-claw agent run` with local Transformers.js (`onnx-community/gemma-4-E2B-it-ONNX`) and `--tools none`:
+
+- **Ingestion & Clustering Pipeline**: `bin/fetch-news.mjs` ingests and deduplicates remote feeds, `bin/news-update.sh` runs headless semantic clustering via `shadow-claw agent run`, and `bin/render-summary.mjs` compiles markdown snapshots (`README.md`) and a static Workbox PWA (`bin/build.sh`).
 
 ---
 

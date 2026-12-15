@@ -6,28 +6,49 @@
   <url>
     <loc>https://xt-ml.github.io/</loc>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/shadow-claw-screenshot-1024x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-daw-1920x993.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/xeyes-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-draw-1920x961.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/xcalc-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-light-meter-1071x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/libreoffice-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-template-1024x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/scribus-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/xt-ml.github.io_shadow-claw-agent-cli-weather-1024x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/gimp-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_block-garden-knowledge-hub-1024x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/inkscape-screenshot.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://xt-ml.github.io/shadow-claw/assets/screenshots/kherrick.github.io_pwgen-knowledge-hub-1024x768.png</image:loc>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-daw-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-draw-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-light-meter-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-template-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-agent-cli-weather-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/news-summary-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/block-garden-knowledge-hub-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/pwgen-knowledge-hub-screenshot.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -38,6 +59,15 @@
   </url>
   <url>
     <loc>https://xt-ml.github.io/libreoffice/</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/scribus/</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/gimp/</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/inkscape/</loc>
   </url>
   <url>
     <loc>https://xt-ml.github.io/shadow-claw-single-file/</loc>

@@ -34,11 +34,11 @@ Zero-install CLI entry points:
 
 Use cases & live demos:
 
-- Browser-inside-a-browser & mobile X11 Linux (Unkernel Alpine WebVM + Chromium/ShadowClaw inside Firefox, `xeyes` in mobile iPad Safari): [xeyes Kiosk](https://xt-ml.github.io/xeyes/) · [xcalc Kiosk](https://xt-ml.github.io/xcalc/) · [LibreOffice Kiosk](https://xt-ml.github.io/libreoffice/) · [YouTube Demo](https://www.youtube.com/watch?v=hZX_M7Sge_I). Kiosk mode is enforced and frameless; use `Ctrl+Shift+Alt+K` or `?kiosk=0` to exit.
+- Browser-inside-a-browser & mobile X11 Linux (Unkernel Alpine WebVM + Chromium/ShadowClaw inside Firefox, `xeyes` in mobile iPad Safari): [xeyes Kiosk](https://xt-ml.github.io/xeyes/) · [xcalc Kiosk](https://xt-ml.github.io/xcalc/) · [LibreOffice Kiosk](https://xt-ml.github.io/libreoffice/) · [Scribus Kiosk](https://xt-ml.github.io/scribus/) · [GIMP Kiosk](https://xt-ml.github.io/gimp/) · [Inkscape Kiosk](https://xt-ml.github.io/inkscape/) · [YouTube Demo](https://www.youtube.com/watch?v=hZX_M7Sge_I). Kiosk mode is enforced and frameless; use `Ctrl+Shift+Alt+K` or `?kiosk=0` to exit.
 - Multi-instance P2P agent swarms & scheduled cron loops (WebRTC DataChannels, `spawn_subagent`, Peer Rooms): [YouTube Demo](https://www.youtube.com/watch?v=h1les1A3gcg)
 - Unified smart home & local-network IoT command centers (dual Matter & Belkin WeMo Streamable HTTP MCP servers, debounced sliders, A2UI switchboards, `BroadcastChannel` sync, local HTTPS)
 - Static personal blogs, portfolios & Knowledge Hubs (DSD SSR, RSS/Atom/RDF feeds with route allow/deny lists, SEO/OG tags, optional hidden-sidebar reader mode)
-- Local-first offline browser/CLI agents & Unix pipelines (`Qwen3-0.6B-ONNX`, `gemma-4-E2B-it-ONNX`, Shared Model Cache): [YouTube Demo](https://www.youtube.com/watch?v=zVxPGHipdvU)
+- Local-first offline browser/CLI agents & Unix pipelines (`Qwen3-0.6B-ONNX`, `gemma-4-E2B-it-ONNX`, Shared Model Cache): [YouTube Demo](https://www.youtube.com/watch?v=zVxPGHipdvU) · [CLI Weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/) · [News Summary](https://kherrick.github.io/news-summary/)
 - Agent-driven Web Audio/MIDI/Graphics/BLE workbenches (`ShadowClaw DAW`, `ShadowClaw Draw`, `TinyDuino LightMeter`)
 - Cross-platform generative UI (A2UI v1.0 for Web Components & CLI TTY) & Stateless MCP live browser tab relaying
 - Portable single-file HTML workspaces (`shadow-claw build --single-file`) & `#file=`/`?file=` URL-shared apps
@@ -49,12 +49,16 @@ Use cases & live demos:
 - [xeyes](https://xt-ml.github.io/xeyes/llms.txt): Frameless ShadowClaw WebVM/X11 kiosk with package-only provisioning and runtime networking disabled · Live at `https://xt-ml.github.io/xeyes/` · Repo `https://github.com/xt-ml/xeyes`
 - [xcalc](https://xt-ml.github.io/xcalc/llms.txt): Frameless ShadowClaw WebVM/X11 kiosk with package-only provisioning and runtime networking disabled · Live at `https://xt-ml.github.io/xcalc/` · Repo `https://github.com/xt-ml/xcalc`
 - [LibreOffice](https://xt-ml.github.io/libreoffice/llms.txt): Native LibreOffice in a frameless WebVM/X11 kiosk with persistent storage, package-only provisioning, and runtime networking disabled · Live at `https://xt-ml.github.io/libreoffice/` · Repo `https://github.com/xt-ml/libreoffice`
+- [Scribus](https://xt-ml.github.io/scribus/llms.txt): Native Scribus desktop publishing suite in a frameless WebVM/X11 kiosk with persistent storage, package-only provisioning, and runtime networking disabled · Live at `https://xt-ml.github.io/scribus/` · Repo `https://github.com/xt-ml/scribus`
+- [GIMP](https://xt-ml.github.io/gimp/llms.txt): Native GIMP 3 raster image editor in a frameless WebVM/X11 kiosk with persistent storage, package-only provisioning, and runtime networking disabled · Live at `https://xt-ml.github.io/gimp/` · Repo `https://github.com/xt-ml/gimp`
+- [Inkscape](https://xt-ml.github.io/inkscape/llms.txt): Native Inkscape vector graphics editor in a frameless WebVM/X11 kiosk with persistent storage, package-only provisioning, and runtime networking disabled · Live at `https://xt-ml.github.io/inkscape/` · Repo `https://github.com/xt-ml/inkscape`
 - [ShadowClaw Single File](https://xt-ml.github.io/shadow-claw-single-file/): Standalone single-file HTML distribution · [README](https://xt-ml.github.io/shadow-claw-single-file/README.md) · Repo `https://github.com/xt-ml/shadow-claw-single-file`
 - [ShadowClaw DAW](https://xt-ml.github.io/shadow-claw-daw/llms.txt): In-browser DAW (15 `<shadow-claw-daw-*>` components, 50 `scdaw_*` tools, SoundFont 2, Web MIDI, spectral/WSOLA DSP, shared `AudioHost`) · Live at `https://xt-ml.github.io/shadow-claw-daw/` · Repo `https://github.com/xt-ml/shadow-claw-daw`
 - [ShadowClaw Draw](https://xt-ml.github.io/shadow-claw-draw/llms.txt): Vector/Bitmap/Animation suite (15 `shadow-claw-draw-*` components, 36 `scdraw_*` tools, Inkscape/GIMP/GIFWorks codecs) · Live at `https://xt-ml.github.io/shadow-claw-draw/` · Repo `https://github.com/xt-ml/shadow-claw-draw`
 - [TinyDuino LightMeter](https://xt-ml.github.io/shadow-claw-light-meter/llms.txt): Hardware light meter workbench (Web Bluetooth / BGAPI, Wokwi C-chip sim, 13 `tinyduino_*` tools, 6 skills) · Live at `https://xt-ml.github.io/shadow-claw-light-meter/` · Repo `https://github.com/xt-ml/shadow-claw-light-meter`
 - [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/llms.txt): Content-only static site & skills starter template · Live at `https://xt-ml.github.io/shadow-claw-template/` · Repo `https://github.com/xt-ml/shadow-claw-template`
 - [ShadowClaw Agent CLI Weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/): Headless Open-Meteo forecasting & `gemma-4-E2B-it-ONNX` GitHub Actions pipeline · [README](https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/README.md) · Repo `https://github.com/xt-ml/shadow-claw-agent-cli-weather`
+- [News Summary](https://kherrick.github.io/news-summary/): Headless feed aggregation, deduplication & `gemma-4-E2B-it-ONNX` thematic clustering pipeline · [README](https://github.com/kherrick/news-summary/blob/main/README.md) · Repo `https://github.com/kherrick/news-summary`
 - [Block Garden Knowledge Hub](https://kherrick.github.io/block-garden-knowledge-hub/llms.txt): 3D voxel sandbox & farming engine docs (8 skills/tools, PDF world-save postcards) · Live at `https://kherrick.github.io/block-garden-knowledge-hub/` · Repo `https://github.com/kherrick/block-garden-knowledge-hub`
 - [pwgen Knowledge Hub](https://kherrick.github.io/pwgen-knowledge-hub/llms.txt): Emscripten WebAssembly `pwgen` & `<x-pwgen>` docs (3 tools/slash commands) · Live at `https://kherrick.github.io/pwgen-knowledge-hub/` · Repo `https://github.com/kherrick/pwgen-knowledge-hub`
 
@@ -67,6 +71,10 @@ Use cases & live demos:
 - [ShadowClaw Agent Skills (RFC v0.2.0)](https://xt-ml.github.io/shadow-claw/.well-known/agent-skills/index.json)
 - [xeyes Agent Skills](https://xt-ml.github.io/xeyes/.well-known/agent-skills/index.json)
 - [xcalc Agent Skills](https://xt-ml.github.io/xcalc/.well-known/agent-skills/index.json)
+- [LibreOffice Agent Skills](https://xt-ml.github.io/libreoffice/.well-known/agent-skills/index.json)
+- [Scribus Agent Skills](https://xt-ml.github.io/scribus/.well-known/agent-skills/index.json)
+- [GIMP Agent Skills](https://xt-ml.github.io/gimp/.well-known/agent-skills/index.json)
+- [Inkscape Agent Skills](https://xt-ml.github.io/inkscape/.well-known/agent-skills/index.json)
 - [ShadowClaw Single File Agent Skills](https://xt-ml.github.io/shadow-claw-single-file/.well-known/agent-skills/index.json)
 - [ShadowClaw DAW Agent Skills](https://xt-ml.github.io/shadow-claw-daw/.well-known/agent-skills/index.json)
 - [ShadowClaw Draw Agent Skills](https://xt-ml.github.io/shadow-claw-draw/.well-known/agent-skills/index.json)
