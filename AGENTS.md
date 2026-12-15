@@ -12,8 +12,9 @@ Static GitHub Pages root portal for the **xt-ml** organization. There is no buil
 - `README.md` — GitHub repository overview, flagship ShadowClaw summary, and project directory table
 - `llms.txt` — Machine-readable LLM discovery index pointing to full URLs across all 16 projects
 - `AGENTS.md` — This file (agent conventions and cross-file sync guardrails)
-- `assets/icons/` — Uniformly named (`<project-slug>-icon.png`) `128×128` launcher icons for the 6 WebVM kiosks
-- `assets/screenshots/` — Centralized, uniformly named (`<project-slug>-screenshot.png`) screenshots across 15 projects
+- `https://xt-ml.github.io/assets/` (served by `xt-ml/assets`, `gh-pages` branch; **do not** store files under `xt-ml.github.io/assets/` because GitHub Pages routes `/assets/*` to the `xt-ml/assets` project site):
+  - `assets/icons/` (`xt-ml/assets/icons/`) — Uniformly named (`<project-slug>-icon.png`) `128×128` launcher icons for the 6 WebVM kiosks
+  - `assets/screenshots/` (`xt-ml/assets/screenshots/`) — Centralized, uniformly named (`<project-slug>-screenshot.png`) screenshots across 15 projects
 - `docs/` — Modular organization-level guides (`README.md`, `shadow-claw.md`, `workbenches.md`, `templates-and-hubs.md`, `discovery-and-protocols.md`)
 - `sitemap.xml` — XML `<sitemapindex>` referencing `sitemap-portal.xml` and the 12 auto-generated `https://xt-ml.github.io/<project>/sitemap.xml` sitemaps
 - `sitemap-portal.xml` — Portal `<urlset>` covering root portal pages, `docs/*.md`, `llms.txt`, `AGENTS.md`, `shadow-claw-single-file/`, and `<image:image>` screenshot URLs (`<lastmod>` is intentionally omitted since this repo is hand-maintained without a build pipeline)
