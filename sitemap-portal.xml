@@ -27,6 +27,9 @@
       <image:loc>https://xt-ml.github.io/assets/screenshots/inkscape-screenshot.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://xt-ml.github.io/assets/screenshots/pwsh-dotnet-screenshot.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://xt-ml.github.io/assets/screenshots/shadow-claw-daw-screenshot.png</image:loc>
     </image:image>
     <image:image>
@@ -68,6 +71,9 @@
   </url>
   <url>
     <loc>https://xt-ml.github.io/inkscape/</loc>
+  </url>
+  <url>
+    <loc>https://xt-ml.github.io/pwsh-dotnet/</loc>
   </url>
   <url>
     <loc>https://xt-ml.github.io/shadow-claw-single-file/</loc>

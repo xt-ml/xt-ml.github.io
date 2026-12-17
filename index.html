@@ -77,7 +77,7 @@
             "@type": "ItemList",
             "@id": "https://xt-ml.github.io/#projects",
             "name": "Published xt-ml Projects & Sites",
-            "numberOfItems": 16,
+            "numberOfItems": 17,
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -355,6 +355,24 @@
                   "operatingSystem": "Web, Linux, macOS, Windows",
                   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
                   "screenshot": "https://xt-ml.github.io/assets/screenshots/pwgen-knowledge-hub-screenshot.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 17,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "PowerShell & .NET",
+                  "description": "PowerShell 7, .NET 10 SDK, and offline C#-to-WASM compiler running in a browser-based ShadowClaw WebVM kiosk.",
+                  "url": "https://xt-ml.github.io/pwsh-dotnet/",
+                  "codeRepository": "https://github.com/xt-ml/pwsh-dotnet",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://opensource.org/licenses/MIT",
+                  "screenshot": "https://xt-ml.github.io/assets/screenshots/pwsh-dotnet-screenshot.png",
                   "publisher": {
                     "@id": "https://xt-ml.github.io/#organization"
                   }
@@ -3418,6 +3436,107 @@
             </ul>
           </div>
         </article>
+
+        <!-- PowerShell & .NET -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-pwsh-dotnet"
+        >
+          <div class="project-card__header project-card__header--kiosk">
+            <div class="project-card__identity">
+              <a
+                href="https://xt-ml.github.io/pwsh-dotnet/"
+                class="project-card__launcher"
+                aria-label="Launch PowerShell and .NET kiosk"
+                title="Launch PowerShell and .NET kiosk"
+              >
+                <img
+                  src="https://xt-ml.github.io/assets/icons/pwsh-dotnet-icon.png"
+                  alt=""
+                  width="128"
+                  height="128"
+                  loading="lazy"
+                  decoding="async"
+                  class="project-card__launcher-img"
+                />
+              </a>
+              <h4 class="project-card__title" id="proj-pwsh-dotnet">
+                <a href="https://xt-ml.github.io/pwsh-dotnet/"
+                  >PowerShell &amp; .NET</a
+                >
+              </h4>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://xt-ml.github.io/pwsh-dotnet/" class="button text"
+                >Launch Kiosk</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://xt-ml.github.io/pwsh-dotnet/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a href="https://github.com/xt-ml/pwsh-dotnet" class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            PowerShell 7, the .NET 10 SDK, and an offline C#-to-WASM compiler
+            run as native applications in a frameless ShadowClaw WebVM kiosk.
+            The first start provisions the tools and starter projects and may
+            take several minutes. Its persistent <code>pwsh-dotnet</code> disk
+            uses networking only during provisioning; guest runtime networking
+            is disabled. Agents can inspect the X11 window and use the VM's
+            terminal tools; the PowerShell profile includes
+            <code>New-CSharpApp</code> and <code>New-X11App</code>.
+          </p>
+          <figure class="project-card__media">
+            <a
+              href="https://xt-ml.github.io/pwsh-dotnet/"
+              class="project-card__media-link"
+              aria-label="Open PowerShell and .NET live site"
+            >
+              <img
+                src="https://xt-ml.github.io/assets/screenshots/pwsh-dotnet-screenshot.png"
+                alt="PowerShell terminal and .NET application running in the WebVM kiosk"
+                width="1010"
+                height="752"
+                loading="lazy"
+                decoding="async"
+                class="project-card__screenshot"
+              />
+            </a>
+          </figure>
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">Kiosk Controls:</h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                Press <code>Ctrl+Shift+Alt+K</code> or visit
+                <a href="https://xt-ml.github.io/pwsh-dotnet/?kiosk=0"
+                  ><code>?kiosk=0</code></a
+                >
+                to leave kiosk mode; use
+                <strong>Launch PowerShell &amp; .NET</strong> to return.
+              </li>
+              <li>
+                <a href="https://xt-ml.github.io/pwsh-dotnet/AGENTS.md"
+                  >Agent Guide</a
+                >
+                ·
+                <a href="https://xt-ml.github.io/pwsh-dotnet/llms.txt"
+                  >LLM Context</a
+                >
+                ·
+                <a
+                  href="https://xt-ml.github.io/pwsh-dotnet/.well-known/agent-skills/index.json"
+                  >Agent Skills Index</a
+                >
+              </li>
+            </ul>
+          </div>
+        </article>
       </section>
 
       <!-- Single File Mode -->
@@ -3522,6 +3641,10 @@
               <a href="https://xt-ml.github.io/gimp/">GIMP Kiosk</a>
               ·
               <a href="https://xt-ml.github.io/inkscape/">Inkscape Kiosk</a>
+              ·
+              <a href="https://xt-ml.github.io/pwsh-dotnet/"
+                >PowerShell &amp; .NET Kiosk</a
+              >
               ·
               <a href="https://www.youtube.com/watch?v=hZX_M7Sge_I"
                 >YouTube Demo</a

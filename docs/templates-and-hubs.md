@@ -67,7 +67,15 @@ Native GIMP 3 raster image editor in a frameless ShadowClaw WebVM kiosk (persist
 
 Native Inkscape vector graphics editor in a frameless ShadowClaw WebVM kiosk (persistent `inkscape` disk namespace). Initial package downloads and installation may take several minutes. Supports headless `--export-type`, `--query-*`, `--actions`, and `--shell` pipelines in the VM terminal.
 
-These kiosks provision Alpine and their X11 packages with package-only networking, persist the VM disk, and then run with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools (plus `terminal_read` and `terminal_send` on LibreOffice, Scribus, GIMP, and Inkscape). Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
+### [PowerShell & .NET](https://xt-ml.github.io/pwsh-dotnet/)
+
+- **Repo**: <https://github.com/xt-ml/pwsh-dotnet>
+- **LLM Context**: <https://xt-ml.github.io/pwsh-dotnet/llms.txt>
+- **Agent Guide**: <https://xt-ml.github.io/pwsh-dotnet/AGENTS.md>
+
+PowerShell 7, the .NET 10 SDK, and an offline C#-to-WASM compiler in a frameless ShadowClaw WebVM kiosk (persistent `pwsh-dotnet` disk namespace). Initial package downloads and setup may take several minutes. The VM terminal includes `New-CSharpApp` and `New-X11App` PowerShell helpers for starter projects.
+
+These kiosks provision Alpine and their X11 packages with package-only networking, persist the VM disk, and then run with runtime networking disabled. The X11 window remains inspectable and controllable through the exposed `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` WebMCP tools (plus `terminal_read` and `terminal_send` on LibreOffice, Scribus, GIMP, Inkscape, and PowerShell & .NET). Press `Ctrl+Shift+Alt+K` or visit `?kiosk=0` to leave kiosk mode and reveal the fallback site.
 
 ---
 

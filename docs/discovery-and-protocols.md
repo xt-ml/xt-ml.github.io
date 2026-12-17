@@ -1,6 +1,6 @@
 # Discovery Endpoints & Protocols
 
-> Machine-readable discovery directory across all 16 published `xt-ml` / `kherrick` ShadowClaw sites.
+> Machine-readable discovery directory across all 17 published `xt-ml` / `kherrick` ShadowClaw sites.
 
 ## Project Discovery Matrix
 
@@ -13,6 +13,7 @@
 | **Scribus**                      | <https://xt-ml.github.io/scribus/>                       | <https://xt-ml.github.io/scribus/llms.txt>                       | <https://xt-ml.github.io/scribus/.well-known/agent-skills/index.json>                       |
 | **GIMP**                         | <https://xt-ml.github.io/gimp/>                          | <https://xt-ml.github.io/gimp/llms.txt>                          | <https://xt-ml.github.io/gimp/.well-known/agent-skills/index.json>                          |
 | **Inkscape**                     | <https://xt-ml.github.io/inkscape/>                      | <https://xt-ml.github.io/inkscape/llms.txt>                      | <https://xt-ml.github.io/inkscape/.well-known/agent-skills/index.json>                      |
+| **PowerShell & .NET**            | <https://xt-ml.github.io/pwsh-dotnet/>                   | <https://xt-ml.github.io/pwsh-dotnet/llms.txt>                   | <https://xt-ml.github.io/pwsh-dotnet/.well-known/agent-skills/index.json>                   |
 | **ShadowClaw Single File**       | <https://xt-ml.github.io/shadow-claw-single-file/>       | —                                                                | <https://xt-ml.github.io/shadow-claw-single-file/.well-known/agent-skills/index.json>       |
 | **ShadowClaw DAW**               | <https://xt-ml.github.io/shadow-claw-daw/>               | <https://xt-ml.github.io/shadow-claw-daw/llms.txt>               | <https://xt-ml.github.io/shadow-claw-daw/.well-known/agent-skills/index.json>               |
 | **ShadowClaw Draw**              | <https://xt-ml.github.io/shadow-claw-draw/>              | <https://xt-ml.github.io/shadow-claw-draw/llms.txt>              | <https://xt-ml.github.io/shadow-claw-draw/.well-known/agent-skills/index.json>              |
