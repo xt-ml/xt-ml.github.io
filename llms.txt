@@ -8,7 +8,7 @@
 - [AGENTS.md](https://xt-ml.github.io/AGENTS.md): Repository layout, cross-file sync contract, HTML/accessibility guardrails, and upstream references
 - [docs/README.md](https://xt-ml.github.io/docs/README.md): Organization documentation index and ecosystem matrix
 - [docs/shadow-claw.md](https://xt-ml.github.io/docs/shadow-claw.md): ShadowClaw deep dive (dual-runtime architecture, WebVM/X11, Shared AudioHost, A2UI v1.0, providers, MCP/WebMCP, Monaco, DSD SSR)
-- [docs/workbenches.md](https://xt-ml.github.io/docs/workbenches.md): Creative & hardware workbenches (ShadowClaw DAW, ShadowClaw Draw, TinyDuino LightMeter)
+- [docs/workbenches.md](https://xt-ml.github.io/docs/workbenches.md): Creative & hardware workbenches (ShadowClaw DAW, ShadowClaw Draw, TinyDuino LightMeter, ShadowClaw RTL-SDR)
 - [docs/templates-and-hubs.md](https://xt-ml.github.io/docs/templates-and-hubs.md): Distributions, starter templates, headless pipelines, and Knowledge Hubs
 - [docs/discovery-and-protocols.md](https://xt-ml.github.io/docs/discovery-and-protocols.md): Master directory of `llms.txt`, `AGENTS.md`, RFC v0.2.0 `agent-skills`, MCP, and A2UI/WebMCP endpoints
 
@@ -39,7 +39,7 @@ Use cases & live demos:
 - Unified smart home & local-network IoT command centers (dual Matter & Belkin WeMo Streamable HTTP MCP servers, debounced sliders, A2UI switchboards, `BroadcastChannel` sync, local HTTPS)
 - Static personal blogs, portfolios & Knowledge Hubs (DSD SSR, RSS/Atom/RDF feeds with route allow/deny lists, SEO/OG tags, optional hidden-sidebar reader mode)
 - Local-first offline browser/CLI agents & Unix pipelines (`Qwen3-0.6B-ONNX`, `gemma-4-E2B-it-ONNX`, Shared Model Cache): [YouTube Demo](https://www.youtube.com/watch?v=zVxPGHipdvU) · [CLI Weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/) · [News Summary](https://kherrick.github.io/news-summary/)
-- Agent-driven Web Audio/MIDI/Graphics/BLE workbenches (`ShadowClaw DAW`, `ShadowClaw Draw`, `TinyDuino LightMeter`)
+- Agent-driven Web Audio/MIDI/Graphics/BLE/SDR workbenches (`ShadowClaw DAW`, `ShadowClaw Draw`, `TinyDuino LightMeter`, `ShadowClaw RTL-SDR`)
 - Cross-platform generative UI (A2UI v1.0 for Web Components & CLI TTY) & Stateless MCP live browser tab relaying
 - Portable single-file HTML workspaces (`shadow-claw build --single-file`) & `#file=`/`?file=` URL-shared apps
 
@@ -57,6 +57,7 @@ Use cases & live demos:
 - [ShadowClaw DAW](https://xt-ml.github.io/shadow-claw-daw/llms.txt): In-browser DAW (15 `<shadow-claw-daw-*>` components, 50 `scdaw_*` tools, SoundFont 2, Web MIDI, spectral/WSOLA DSP, shared `AudioHost`) · Live at `https://xt-ml.github.io/shadow-claw-daw/` · Repo `https://github.com/xt-ml/shadow-claw-daw`
 - [ShadowClaw Draw](https://xt-ml.github.io/shadow-claw-draw/llms.txt): Vector/Bitmap/Animation suite (15 `shadow-claw-draw-*` components, 36 `scdraw_*` tools, Inkscape/GIMP/GIFWorks codecs) · Live at `https://xt-ml.github.io/shadow-claw-draw/` · Repo `https://github.com/xt-ml/shadow-claw-draw`
 - [TinyDuino LightMeter](https://xt-ml.github.io/shadow-claw-light-meter/llms.txt): Hardware light meter workbench (Web Bluetooth / BGAPI, Wokwi C-chip sim, 13 `tinyduino_*` tools, 6 skills) · Live at `https://xt-ml.github.io/shadow-claw-light-meter/` · Repo `https://github.com/xt-ml/shadow-claw-light-meter`
+- [ShadowClaw RTL-SDR](https://xt-ml.github.io/shadow-claw-rtl-sdr/llms.txt): WebUSB RTL2832U SDR workbench (Synthetic RF Demo, WBFM/NBFM/AM/USB/LSB/CW, SigMF capture/replay, 14 `<shadow-claw-rtl-sdr-*>` components, 14 `rtl_sdr_*` tools, 5 skills, `BroadcastChannel` bridge with Undo & Read-only lock) · Live at `https://xt-ml.github.io/shadow-claw-rtl-sdr/` · Repo `https://github.com/xt-ml/shadow-claw-rtl-sdr`
 - [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/llms.txt): Content-only static site & skills starter template · Live at `https://xt-ml.github.io/shadow-claw-template/` · Repo `https://github.com/xt-ml/shadow-claw-template`
 - [ShadowClaw Agent CLI Weather](https://xt-ml.github.io/shadow-claw-agent-cli-weather/): Headless Open-Meteo forecasting & `gemma-4-E2B-it-ONNX` GitHub Actions pipeline · [README](https://github.com/xt-ml/shadow-claw-agent-cli-weather/blob/main/README.md) · Repo `https://github.com/xt-ml/shadow-claw-agent-cli-weather`
 - [News Summary](https://kherrick.github.io/news-summary/): Headless feed aggregation, deduplication & `gemma-4-E2B-it-ONNX` thematic clustering pipeline · [README](https://github.com/kherrick/news-summary/blob/main/README.md) · Repo `https://github.com/kherrick/news-summary`
@@ -81,6 +82,7 @@ Use cases & live demos:
 - [ShadowClaw DAW Agent Skills](https://xt-ml.github.io/shadow-claw-daw/.well-known/agent-skills/index.json)
 - [ShadowClaw Draw Agent Skills](https://xt-ml.github.io/shadow-claw-draw/.well-known/agent-skills/index.json)
 - [TinyDuino LightMeter Agent Skills](https://xt-ml.github.io/shadow-claw-light-meter/.well-known/agent-skills/index.json)
+- [ShadowClaw RTL-SDR Agent Skills](https://xt-ml.github.io/shadow-claw-rtl-sdr/.well-known/agent-skills/index.json)
 - [ShadowClaw Template Agent Skills](https://xt-ml.github.io/shadow-claw-template/.well-known/agent-skills/index.json)
 - [ShadowClaw Agent CLI Weather Agent Skills](https://xt-ml.github.io/shadow-claw-agent-cli-weather/.well-known/agent-skills/index.json)
 - [Block Garden Knowledge Hub Agent Skills](https://kherrick.github.io/block-garden-knowledge-hub/.well-known/agent-skills/index.json)

@@ -77,7 +77,7 @@
             "@type": "ItemList",
             "@id": "https://xt-ml.github.io/#projects",
             "name": "Published xt-ml Projects & Sites",
-            "numberOfItems": 17,
+            "numberOfItems": 18,
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -373,6 +373,24 @@
                   "operatingSystem": "Web",
                   "license": "https://opensource.org/licenses/MIT",
                   "screenshot": "https://xt-ml.github.io/assets/screenshots/pwsh-dotnet-screenshot.png",
+                  "publisher": {
+                    "@id": "https://xt-ml.github.io/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 18,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "ShadowClaw RTL-SDR",
+                  "description": "Mobile-first WebUSB RTL2832U software-defined radio workbench with WBFM/NBFM/AM/USB/LSB/CW demodulation, zero-hardware Synthetic RF Demo mode, configurable 512-8192 FFT spectrum (CubeHelix palette, draggable VFO passband handles), frequency-shifted 64-frame waterfall, SigMF capture/replay, 14 <shadow-claw-rtl-sdr-*> Web Components, 14 rtl_sdr_* WebMCP tools, 5 skills, and operator Undo & Read-only lock.",
+                  "url": "https://xt-ml.github.io/shadow-claw-rtl-sdr/",
+                  "codeRepository": "https://github.com/xt-ml/shadow-claw-rtl-sdr",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web",
+                  "license": "https://opensource.org/licenses/MIT",
+                  "screenshot": "https://xt-ml.github.io/assets/screenshots/shadow-claw-rtl-sdr-screenshot.png",
                   "publisher": {
                     "@id": "https://xt-ml.github.io/#organization"
                   }
@@ -2278,6 +2296,149 @@
             </ul>
           </div>
         </article>
+
+        <!-- ShadowClaw RTL-SDR -->
+        <article
+          class="card outlined project-card"
+          aria-labelledby="proj-rtl-sdr"
+        >
+          <div class="project-card__header">
+            <h4 class="project-card__title" id="proj-rtl-sdr">
+              <a href="https://xt-ml.github.io/shadow-claw-rtl-sdr/"
+                >ShadowClaw RTL-SDR</a
+              >
+            </h4>
+            <div class="project-card__actions">
+              <a
+                href="https://xt-ml.github.io/shadow-claw-rtl-sdr/"
+                class="button text"
+                >Live App</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-rtl-sdr/blob/main/README.md"
+                class="button text"
+                >README</a
+              >
+              <span class="sep" aria-hidden="true">·</span>
+              <a
+                href="https://github.com/xt-ml/shadow-claw-rtl-sdr"
+                class="button text"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+          <p class="subtitle project-card__desc">
+            Mobile-first WebUSB RTL2832U software-defined radio workbench built
+            with <code>@jtarrio/webrtlsdr</code> and
+            <code>@jtarrio/signals</code>. Features WBFM, NBFM, AM, USB, LSB,
+            and CW demodulation, a built-in zero-hardware
+            <strong>Synthetic RF Demo</strong> source, configurable 512–8192 FFT
+            spectrum (CubeHelix, neutral, warm, and cool palettes; draggable VFO
+            passband handles), frequency-shifted 64-frame waterfall, decimated
+            I/Q oscilloscope, multi-VFOs, SigMF
+            <code>ci8</code>/<code>ci16_le</code>/<code>cf32_le</code> recording
+            &amp; paced replay, bookmarks, 14
+            <code>&lt;shadow-claw-rtl-sdr-*&gt;</code> Web Components (plus
+            compatibility
+            <code>&lt;shadow-claw-rtl-sdr-control-panel&gt;</code>), 14
+            annotated <code>rtl_sdr_*</code> WebMCP tools, 5 declarative skills
+            (<code>/rtl-sdr</code>, <code>/rtl-sdr-band-scan</code>,
+            <code>/rtl-sdr-identify</code>, <code>/rtl-sdr-capture</code>,
+            <code>/rtl-sdr-demo-tour</code>), a
+            <code>BroadcastChannel</code> RPC bridge, and an operator Agent
+            Control strip with Undo &amp; persisted Read-only lock.
+          </p>
+
+          <figure class="project-card__media">
+            <a
+              href="https://xt-ml.github.io/shadow-claw-rtl-sdr/"
+              class="project-card__media-link"
+              aria-label="Open ShadowClaw RTL-SDR live site"
+            >
+              <img
+                src="https://xt-ml.github.io/assets/screenshots/shadow-claw-rtl-sdr-screenshot.png"
+                alt="ShadowClaw RTL-SDR workbench displaying live FFT spectrum, waterfall history, tuning controls, and SigMF tools"
+                width="1460"
+                height="989"
+                loading="lazy"
+                decoding="async"
+                class="project-card__screenshot"
+              />
+            </a>
+          </figure>
+
+          <div class="project-card__subpages">
+            <h5 class="project-card__subpages-heading">
+              Published Pages &amp; Guides:
+            </h5>
+            <ul class="project-card__subpages-list">
+              <li>
+                <a href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/"
+                  >Portal Index</a
+                >
+                (<code>/main/</code>) — Overview of WebUSB reception, live
+                demodulation, Synthetic RF Demo mode, SigMF capture/replay, and
+                Agentic SDR controls.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/rtl-sdr/"
+                  >RTL-SDR WebUSB Workbench</a
+                >
+                (<code>/main/rtl-sdr/</code>) — Interactive receiver, spectrum,
+                waterfall, I/Q oscilloscope, multi-VFO, SigMF, bookmarks, and
+                Agent Control strip.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/architecture/"
+                  >Architecture &amp; Signal Pipeline</a
+                >
+                (<code>/main/architecture/</code>) — Shared
+                <code>CompositeReceiver</code> pipeline, FFT/waterfall
+                performance boundaries, pinned dependency APIs, and Agentic SDR
+                layer.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/workbench/"
+                  >Workbench Guide</a
+                >
+                (<code>/main/workbench/</code>) — Demo Signal, tuning/demod
+                controls, CubeHelix &amp; passband dragging, multi-VFOs,
+                bookmarks, dock splitter, and focus views.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/recording-replay/"
+                  >Recording &amp; Replay</a
+                >
+                (<code>/main/recording-replay/</code>) —
+                <code>CaptureController</code> streaming/Blob SigMF capture and
+                paced replay with seek, pause, and speed controls.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/troubleshooting/"
+                  >Troubleshooting</a
+                >
+                (<code>/main/troubleshooting/</code>) — Demo mode fallback,
+                WebUSB/audio diagnostics, Agent Read-only lock, and decoder
+                status notes.
+              </li>
+              <li>
+                <a
+                  href="https://xt-ml.github.io/shadow-claw-rtl-sdr/main/attribution/"
+                  >Attribution &amp; Provenance</a
+                >
+                (<code>/main/attribution/</code>) — Credits for ShadowClaw,
+                <code>@jtarrio/webrtlsdr</code>, <code>@jtarrio/signals</code>,
+                and <code>@jtarrio/radioreceiver</code> UX patterns.
+              </li>
+            </ul>
+          </div>
+        </article>
       </section>
 
       <!-- Interactive Knowledge Hubs -->
@@ -3766,17 +3927,19 @@
 
           <div class="feature-item">
             <h4 class="feature-item__title">
-              Agent-Controlled Creative Studios &amp; Physical BLE Hardware
+              Agent-Controlled Creative Studios &amp; Physical BLE/RF Hardware
             </h4>
             <p class="feature-item__desc">
-              Turn Web Audio, Web MIDI, SVG/Canvas 2D, and Web Bluetooth GATT
-              into agent-controllable workbenches via WebMCP—composing and
-              bouncing audio (<code>ShadowClaw DAW</code>, including live WebVM
-              bus capture via shared <code>AudioHost</code>), creating
-              vector/bitmap animations (<code>ShadowClaw Draw</code>), and
-              streaming telemetry from physical microcontrollers (<code
+              Turn Web Audio, Web MIDI, SVG/Canvas 2D, Web Bluetooth GATT, and
+              WebUSB RTL-SDR into agent-controllable workbenches via
+              WebMCP—composing and bouncing audio (<code>ShadowClaw DAW</code>,
+              including live WebVM bus capture via shared
+              <code>AudioHost</code>), creating vector/bitmap animations (<code
+                >ShadowClaw Draw</code
+              >), streaming telemetry from physical microcontrollers (<code
                 >TinyDuino LightMeter</code
-              >).
+              >), and tuning/recording software-defined radio with a
+              zero-hardware Demo mode (<code>ShadowClaw RTL-SDR</code>).
             </p>
             <p class="feature-item__links">
               <a href="https://xt-ml.github.io/shadow-claw-daw/">DAW</a>
@@ -3786,6 +3949,8 @@
               <a href="https://xt-ml.github.io/shadow-claw-light-meter/"
                 >LightMeter</a
               >
+              ·
+              <a href="https://xt-ml.github.io/shadow-claw-rtl-sdr/">RTL-SDR</a>
             </p>
           </div>
 
@@ -4091,6 +4256,19 @@ npx shadow-claw icons</code></pre>
             Bluetooth GATT, Wokwi C-chip simulation, and 13 declarative
             <code>tinyduino_*</code> WebMCP tools, exposing instant slash
             commands without LLM latency.
+          </li>
+          <li>
+            <strong>WebUSB SDR Workbench pattern:</strong>
+            <a href="https://github.com/xt-ml/shadow-claw-rtl-sdr"
+              >shadow-claw-rtl-sdr</a
+            >
+            demonstrates direct WebUSB RTL2832U reception (<code
+              >@jtarrio/webrtlsdr</code
+            >
+            + <code>@jtarrio/signals</code>), a zero-hardware Synthetic RF Demo
+            source, SigMF recording/replay, <code>BroadcastChannel</code> RPC
+            with operator Undo &amp; Read-only lock, 14 annotated
+            <code>rtl_sdr_*</code> WebMCP tools, and 5 declarative skills.
           </li>
           <li>
             <strong>Kiosk mode deployment pattern:</strong>
